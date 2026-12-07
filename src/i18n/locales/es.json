@@ -47,7 +47,7 @@
     },
     "language": {
       "title": "¿En qué idioma?",
-      "subtitle": "Puedes cambiarlo después en tu perfil."
+      "subtitle": "Puedes cambiarlo después en el Menú."
     },
     "name": {
       "title": "¿Cuál es tu nombre completo?",
@@ -192,7 +192,51 @@
     "notifyCta": "Recibir mi energía cada día",
     "notifyOn": "Recordatorio diario activado a las {{time}}",
     "meditationBanner": "Para meditaciones y prácticas, conoce nuestra app de meditación",
-    "streak_one": "{{count}} día seguido"
+    "streak_one": "{{count}} día seguido",
+    "highlight": "Destacado del día: {{area}}",
+    "seeMore": "Ver más",
+    "tapForMore": "Toca para entender",
+    "sky": "Cielo de hoy",
+    "skyHint": "Cómo los planetas de hoy tocan tu carta",
+    "skyEmpty": "Cielo tranquilo: ningún aspecto fuerte con tu carta hoy. Buen día para seguir a tu ritmo.",
+    "angelOfHour": "Ángel de la hora",
+    "angelHourAt": "Rige ahora, de {{from}} a {{to}}",
+    "detail": {
+      "energy": "Energía del día",
+      "card": "Carta del día",
+      "angel": "Ángel del día",
+      "moon": "Luna de hoy",
+      "numbers": "Números del día",
+      "sky": "Cielo de hoy"
+    },
+    "howTitle": "Cómo llegamos aquí",
+    "howEnergy": "La energía del día cruza tres fuentes: tu día personal en numerología, los tránsitos de hoy sobre tu carta natal y la fase y el signo de la Luna. Cada una suma o resta puntos de amor, trabajo y energía, en una escala de 1 a 5.",
+    "favors": "Favorece",
+    "avoid": "Evita",
+    "areaAdvice": "Consejo por área",
+    "keywords": "Palabras clave",
+    "upright": "Sentido al derecho",
+    "reversedMeaning": "Sentido invertido",
+    "cardHowTo": "Usa la carta como un consejo para el día: muestra la energía que pide tu atención, no un destino fijo. Reléela por la noche y observa dónde apareció.",
+    "cardSummary": "Esencia",
+    "angelAbout": "Cada uno de los 72 ángeles de la Cábala rige unos cinco días del año y 20 minutos de cada día. El ángel del día rige la fecha de hoy; el ángel de la hora cambia cada 20 minutos.",
+    "angelHow": "Para conectar, piensa en una intención ligada al atributo del ángel, enciende una vela si quieres y lee el salmo indicado.",
+    "choir": "Coro",
+    "psalm": "Salmo",
+    "attribute": "Atributo",
+    "moonPhaseLabel": "La fase",
+    "moonSignLabel": "Luna en {{sign}}",
+    "ritual": "Pequeño ritual",
+    "moonSignText": "Hoy las emociones colectivas toman el tono de {{sign}}: {{summary}}",
+    "numbersAbout": "Los números personales salen de tu fecha de nacimiento sumada a la fecha de hoy. El año da el tema general, el mes el clima de las semanas y el día muestra lo que fluye mejor ahora.",
+    "monthTheme": "Mes personal {{n}}: {{title}}",
+    "yearTheme": "Año personal {{n}}: {{title}}",
+    "skyAbout": "Los aspectos de abajo comparan dónde están hoy los planetas con las posiciones de tu carta natal. Los aspectos fluidos (trígono, sextil) facilitan; los tensos (cuadratura, oposición) piden ajuste.",
+    "transitLine": "{{aspect}}: {{planet}} de hoy y {{natal}} natal {{meaning}}.",
+    "exact": "exacto",
+    "orb": "orbe {{orb}}°",
+    "touches": "Activa {{fn}}.",
+    "period": "Regencia"
   },
   "map": {
     "title": "Mi Mapa",
@@ -504,7 +548,14 @@
       "iching": "I Ching",
       "runes": "Runas",
       "ask": "Oráculo IA"
-    }
+    },
+    "suggestions": [
+      "¿Qué necesito saber sobre mi amor ahora?",
+      "¿Cuál es el mejor camino en mi carrera?",
+      "¿Qué está trabando mis finanzas?",
+      "¿Qué energía debo cultivar esta semana?",
+      "¿Esta persona es buena para mí?"
+    ]
   },
   "rel": {
     "title": "Relaciones",
@@ -614,7 +665,16 @@
     "notConfigured": "Suscripciones aún no configuradas: en este modo de pruebas todo está liberado.",
     "active": "Suscripción activa",
     "terms": "La suscripción se renueva automáticamente y puede cancelarse en cualquier momento en la tienda.",
-    "error": "No fue posible completar la compra."
+    "error": "No fue posible completar la compra.",
+    "heroTitle": "{{name}}, tu carta completa está lista",
+    "save": "Ahorra {{pct}}%",
+    "perMonth": "{{price}}/mes",
+    "startTrial": "Empezar {{days}} días gratis",
+    "timelineToday": "Hoy",
+    "timelineTodayText": "Todo liberado: Síntesis con IA, previsiones y oráculos sin límite.",
+    "timelineEnd": "Día {{day}}",
+    "timelineEndText": "Empieza la suscripción. Cancela antes y no pagas nada.",
+    "cancelAnytime": "Sin compromiso: cancela cuando quieras en la tienda."
   },
   "share": {
     "title": "Compartir",
@@ -631,7 +691,13 @@
     "myDay": "Mi energía de hoy",
     "ourCompat": "Nuestra compatibilidad",
     "myBodygraph": "Mi Diseño Humano",
-    "mySynthesis": "Mi Síntesis"
+    "mySynthesis": "Mi Síntesis",
+    "myCard": "Mi carta del día",
+    "myAngel": "Mi ángel del día",
+    "myMoon": "La Luna de hoy",
+    "myNumbers": "Mis números del día",
+    "mySky": "Mi cielo de hoy",
+    "preview": "Vista previa"
   },
   "lib": {
     "title": "Biblioteca",
@@ -692,5 +758,37 @@
     "message": "Se descargó una versión nueva de la app. ¿Quieres reiniciar ahora para usarla?",
     "later": "Después",
     "now": "Actualizar ahora"
+  },
+  "auth": {
+    "continueGoogle": "Continuar con Google",
+    "account": "Cuenta",
+    "signedInAs": "Conectado como {{email}}",
+    "signOut": "Cerrar sesión",
+    "hint": "Entra con tu cuenta de Google para mantener tu suscripción en cualquier celular.",
+    "error": "No se pudo entrar con Google. Inténtalo de nuevo.",
+    "welcome": "¡Hola, {{name}}! Ahora solo faltan tus datos de nacimiento."
+  },
+  "menu": {
+    "tab": "Menú",
+    "title": "Menú",
+    "profile": "Perfil y ajustes",
+    "profileHint": "Datos de nacimiento, apariencia, recordatorios",
+    "language": "Idioma",
+    "subscription": "Suscripción",
+    "library": "Biblioteca",
+    "history": "Historial del oráculo",
+    "wrapped": "Resumen del año",
+    "account": "Mi cuenta",
+    "explore": "Explorar",
+    "about": "Acerca de",
+    "shareApp": "Recomendar la app",
+    "shareMessage": "Estoy usando {{app}} para conocerme mejor: numerología, tarot y astrología en una sola lectura. {{url}}",
+    "rate": "Calificar en Google Play",
+    "contact": "Contáctanos",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "version": "Versión {{version}}",
+    "updated": "Actualizado el {{date}}",
+    "languageHint": "Toda la app cambia al idioma que elijas."
   }
 }

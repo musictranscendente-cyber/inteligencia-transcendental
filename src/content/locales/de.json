@@ -1,0 +1,2557 @@
+{
+ "ANGEL_ATTRIBUTES.0": "Wille, Initiative und Energie zum Anfangen.",
+ "ANGEL_ATTRIBUTES.1": "Liebe, Treue und Harmonie in Beziehungen.",
+ "ANGEL_ATTRIBUTES.10": "Sieg, Anerkennung und Erfolg.",
+ "ANGEL_ATTRIBUTES.11": "Zuflucht, Träume und Intuition.",
+ "ANGEL_ATTRIBUTES.12": "Treue, Verbundenheit und Freundschaft.",
+ "ANGEL_ATTRIBUTES.13": "Gerechtigkeit, Wahrheit und Befreiung.",
+ "ANGEL_ATTRIBUTES.14": "Reinigung, Glaube und neue Ideen.",
+ "ANGEL_ATTRIBUTES.15": "Loyalität, Führung und Schutz.",
+ "ANGEL_ATTRIBUTES.16": "Inspiration, Intuition und Kreativität.",
+ "ANGEL_ATTRIBUTES.17": "Wahrheit, Gerechtigkeit und schnelle Hilfe.",
+ "ANGEL_ATTRIBUTES.18": "Gedächtnis, Intelligenz und Freude.",
+ "ANGEL_ATTRIBUTES.19": "Berufung, Spiritualität und Erlösung.",
+ "ANGEL_ATTRIBUTES.2": "Schutz, Aufbau und Überwindung von Widrigkeiten.",
+ "ANGEL_ATTRIBUTES.20": "Studium, Wissenschaft und Lernen.",
+ "ANGEL_ATTRIBUTES.21": "Glück, Ruhm und Diplomatie.",
+ "ANGEL_ATTRIBUTES.22": "Natur, Schutz und Fürsorge.",
+ "ANGEL_ATTRIBUTES.23": "Schutz, Zuflucht und Aufrichtigkeit.",
+ "ANGEL_ATTRIBUTES.24": "Weisheit, Geheimnis und Spiritualität.",
+ "ANGEL_ATTRIBUTES.25": "Diplomatie, Betrachtung und gute Vereinbarungen.",
+ "ANGEL_ATTRIBUTES.26": "Freiheit, Frieden und Licht für andere.",
+ "ANGEL_ATTRIBUTES.27": "Umsicht, Schutz vor dem Unerwarteten und langes Leben.",
+ "ANGEL_ATTRIBUTES.28": "Befreiung, Meditation und Glaube.",
+ "ANGEL_ATTRIBUTES.29": "Fruchtbare Ideen, Geduld und Lebensfreude.",
+ "ANGEL_ATTRIBUTES.3": "Reisen, günstige Veränderungen und beruflicher Erfolg.",
+ "ANGEL_ATTRIBUTES.30": "Talent, brillante Ideen und Planung.",
+ "ANGEL_ATTRIBUTES.31": "Milde, Gerechtigkeit und Edelmut.",
+ "ANGEL_ATTRIBUTES.32": "Verantwortung, Loyalität und Urteilsvermögen.",
+ "ANGEL_ATTRIBUTES.33": "Disziplin, Vertrauen und Gelassenheit.",
+ "ANGEL_ATTRIBUTES.34": "Versöhnung in der Familie, Harmonie und Frieden.",
+ "ANGEL_ATTRIBUTES.35": "Arbeit, Berufung und Freiheit.",
+ "ANGEL_ATTRIBUTES.36": "Inspiration, Mut und Sieg.",
+ "ANGEL_ATTRIBUTES.37": "Wahrheit, Schutz und heilige Rituale.",
+ "ANGEL_ATTRIBUTES.38": "Respekt, Harmonie in der Familie und Dankbarkeit.",
+ "ANGEL_ATTRIBUTES.39": "Trost, Freude und Befreiung.",
+ "ANGEL_ATTRIBUTES.4": "Frieden, Lernen und innere Ordnung.",
+ "ANGEL_ATTRIBUTES.40": "Mission, Glaube und spirituelle Führung.",
+ "ANGEL_ATTRIBUTES.41": "Ordnung, Autorität und politische Weisheit.",
+ "ANGEL_ATTRIBUTES.42": "Wohlstand, Frieden und Unterstützung.",
+ "ANGEL_ATTRIBUTES.43": "Schutz, Mut und Sieg.",
+ "ANGEL_ATTRIBUTES.44": "Motivation, Willenskraft und Lebensenergie.",
+ "ANGEL_ATTRIBUTES.45": "Offenbarung, Entdeckungen und Dankbarkeit.",
+ "ANGEL_ATTRIBUTES.46": "Betrachtung, Wahrheit und Gerechtigkeit.",
+ "ANGEL_ATTRIBUTES.47": "Liebe, Fruchtbarkeit und Versöhnung.",
+ "ANGEL_ATTRIBUTES.48": "Größe, Erhebung und Weisheit.",
+ "ANGEL_ATTRIBUTES.49": "Beredsamkeit, Barmherzigkeit und gute Entscheidungen.",
+ "ANGEL_ATTRIBUTES.5": "Licht, emotionales Gleichgewicht und künstlerisches Talent.",
+ "ANGEL_ATTRIBUTES.50": "Weisheit, Wissen und Betrachtung.",
+ "ANGEL_ATTRIBUTES.51": "Demut, Geduld und Überwindung.",
+ "ANGEL_ATTRIBUTES.52": "Spiritualität, Wissenschaft und Meditation.",
+ "ANGEL_ATTRIBUTES.53": "Stabilität, langes Leben und Schönheit.",
+ "ANGEL_ATTRIBUTES.54": "Glaube, Moral und Hoffnung.",
+ "ANGEL_ATTRIBUTES.55": "Glück, Bescheidenheit und Anerkennung.",
+ "ANGEL_ATTRIBUTES.56": "Wohlstand, Urteilsvermögen und Mut.",
+ "ANGEL_ATTRIBUTES.57": "Innere Stärke, Mut und Sieg.",
+ "ANGEL_ATTRIBUTES.58": "Reichtum, Wissen und Organisation.",
+ "ANGEL_ATTRIBUTES.59": "Wiedergutmachung, Loyalität und Gleichgewicht.",
+ "ANGEL_ATTRIBUTES.6": "Geduld und Verständnis für die Geheimnisse des Lebens.",
+ "ANGEL_ATTRIBUTES.60": "Freundschaft, Verbundenheit und Freude.",
+ "ANGEL_ATTRIBUTES.61": "Weisheit, Frieden und Philosophie.",
+ "ANGEL_ATTRIBUTES.62": "Verbindung, Wohlstand und gute Geschäfte.",
+ "ANGEL_ATTRIBUTES.63": "Inspiration, Kreativität und Schreiben.",
+ "ANGEL_ATTRIBUTES.64": "Weisheit, Erfolg und neue Vorhaben.",
+ "ANGEL_ATTRIBUTES.65": "Ruhe, friedlicher Schlaf und Harmonie.",
+ "ANGEL_ATTRIBUTES.66": "Verwandlung, Trost und langes Leben.",
+ "ANGEL_ATTRIBUTES.67": "Fülle, Natur und Fruchtbarkeit.",
+ "ANGEL_ATTRIBUTES.68": "Gerechtigkeit und Wiederfinden von Verlorenem.",
+ "ANGEL_ATTRIBUTES.69": "Regeneration, Verwandlung und Erneuerung.",
+ "ANGEL_ATTRIBUTES.7": "Segen, gute Ernte und Dankbarkeit.",
+ "ANGEL_ATTRIBUTES.70": "Schutz, Sieg und Frieden.",
+ "ANGEL_ATTRIBUTES.71": "Abschluss von Zyklen und Neuanfänge.",
+ "ANGEL_ATTRIBUTES.8": "Vergebung, Barmherzigkeit und Versöhnung.",
+ "ANGEL_ATTRIBUTES.9": "Gnade, Erneuerung und Neuanfänge.",
+ "ANIMALS_TEXT.dog": {
+  "name": "Hund",
+  "summary": "Treu, gerecht und beschützend.",
+  "text": "Der Hund ist treu, aufrichtig und großzügig. Er verteidigt seine Lieben und das Richtige und baut echte, dauerhafte Freundschaften auf."
+ },
+ "ANIMALS_TEXT.dragon": {
+  "name": "Drache",
+  "summary": "Charismatisch, ehrgeizig und voller Lebenskraft.",
+  "text": "Der Drache ist selbstbewusst, visionär und energiegeladen. Er denkt groß, inspiriert andere und strebt nach Erfolgen, die seiner Fantasie würdig sind."
+ },
+ "ANIMALS_TEXT.goat": {
+  "name": "Ziege",
+  "summary": "Kreativ, feinfühlig und fürsorglich.",
+  "text": "Die Ziege ist künstlerisch, sanft und einfühlsam. Sie blüht in ruhiger, schöner Umgebung auf und hat ein Talent dafür, zu umsorgen und Schönheit zu schaffen."
+ },
+ "ANIMALS_TEXT.horse": {
+  "name": "Pferd",
+  "summary": "Frei, lebhaft und voller Energie.",
+  "text": "Das Pferd ist begeistert, unabhängig und kommunikativ. Es liebt Bewegung, Reisen und Freiheit und steckt andere mit seiner Lebenskraft an."
+ },
+ "ANIMALS_TEXT.monkey": {
+  "name": "Affe",
+  "summary": "Schlau, lustig und erfinderisch.",
+  "text": "Der Affe ist neugierig, vielseitig und gut gelaunt. Er löst Probleme kreativ, lernt schnell und liebt Neues."
+ },
+ "ANIMALS_TEXT.ox": {
+  "name": "Büffel",
+  "summary": "Geduldig, stark und vertrauenswürdig.",
+  "text": "Der Büffel ist fleißig, methodisch und loyal. Er kommt mit ruhiger Entschlossenheit voran und verdient sich Respekt durch Beständigkeit und Worttreue."
+ },
+ "ANIMALS_TEXT.pig": {
+  "name": "Schwein",
+  "summary": "Großzügig, aufrichtig und lebensfroh.",
+  "text": "Das Schwein ist gütig, tolerant und optimistisch. Es genießt die Freuden des Lebens, vertraut den Menschen und hat ein sehr großzügiges Herz."
+ },
+ "ANIMALS_TEXT.rabbit": {
+  "name": "Hase",
+  "summary": "Sanft, elegant und diplomatisch.",
+  "text": "Der Hase ist feinfühlig, kultiviert und intuitiv. Er schätzt Frieden, Schönheit und Harmonie in Beziehungen und hat ein Talent, Konflikte klug zu vermeiden."
+ },
+ "ANIMALS_TEXT.rat": {
+  "name": "Ratte",
+  "summary": "Klug, charmant und schnell im Erkennen von Chancen.",
+  "text": "Die Ratte ist einfallsreich, gesellig und wachsam. Sie passt sich gut an, legt Reserven für die Zukunft an und findet kreative Lösungen, wo andere Probleme sehen."
+ },
+ "ANIMALS_TEXT.rooster": {
+  "name": "Hahn",
+  "summary": "Aufmerksam, ehrlich und fleißig.",
+  "text": "Der Hahn ist ordentlich, direkt und detailverliebt. Er hat Pflichtgefühl, macht Dinge gern gut und sagt die Wahrheit ohne Umschweife."
+ },
+ "ANIMALS_TEXT.snake": {
+  "name": "Schlange",
+  "summary": "Weise, intuitiv und geheimnisvoll.",
+  "text": "Die Schlange ist nachdenklich, elegant und scharfsinnig. Sie beobachtet, bevor sie handelt, vertraut ihrer Intuition und sieht oft das Verborgene."
+ },
+ "ANIMALS_TEXT.tiger": {
+  "name": "Tiger",
+  "summary": "Mutig, anziehend und leidenschaftlich bei Herausforderungen.",
+  "text": "Der Tiger ist kühn, unabhängig und beschützend. Er führt mit Leidenschaft, verteidigt seine Überzeugungen und lebt jede Lebensphase intensiv."
+ },
+ "AREA_ADVICE.energy": {
+  "low": "Der Akku ist schwächer. Achte auf Pausen, trink Wasser und vergleich dich nicht mit dem Tempo anderer.",
+  "mid": "Ausgewogene Energie. Wechsle zwischen Fokus und Ruhe, um gut durch den Tag zu kommen.",
+  "high": "Viel Lebenskraft. Nutze sie für Sport, liegengebliebene Aufgaben und das, was du aufgeschoben hast."
+ },
+ "AREA_ADVICE.love": {
+  "low": "Gefühle sind heute empfindlicher. Wähle Freundlichkeit statt Vorwürfen und verschieb schwierige Gespräche auf einen anderen Tag.",
+  "mid": "Ein stabiles Klima in Beziehungen. Eine einfache Geste der Aufmerksamkeit bewirkt mehr als große Worte.",
+  "high": "Ein offenes, anziehendes Herz. Ideal für Verabredungen, Versöhnungen und um zu sagen, was du fühlst."
+ },
+ "AREA_ADVICE.work": {
+  "low": "Die Arbeit verlangt Prüfung, keine Kühnheit. Kontrolliere Details und unterschreib oder entscheide nichts aus dem Impuls.",
+  "mid": "Ein produktives, berechenbares Tempo. Ein guter Tag, um Routineaufgaben stetig voranzubringen.",
+  "high": "Ein starker Tag für Karriere und Geld. Stell Ideen vor, verhandle und ergreif die Initiative."
+ },
+ "ASPECTS_TEXT.conjunction": {
+  "name": "Konjunktion",
+  "symbol": "☌",
+  "meaning": "verschmelzen ihre Energien und wirken zusammen"
+ },
+ "ASPECTS_TEXT.opposition": {
+  "name": "Opposition",
+  "symbol": "☍",
+  "meaning": "ziehen in entgegengesetzte Richtungen und verlangen Ausgleich"
+ },
+ "ASPECTS_TEXT.sextile": {
+  "name": "Sextil",
+  "symbol": "⚹",
+  "meaning": "öffnen Chancen, wenn du handelst"
+ },
+ "ASPECTS_TEXT.square": {
+  "name": "Quadrat",
+  "symbol": "□",
+  "meaning": "erzeugen Spannung, die Wachstum antreibt"
+ },
+ "ASPECTS_TEXT.trine": {
+  "name": "Trigon",
+  "symbol": "△",
+  "meaning": "fließen leicht und stützen einander"
+ },
+ "CHAKRAS.0": {
+  "name": "Wurzel",
+  "sanskrit": "Muladhara",
+  "theme": "Sicherheit und Erdung",
+  "text": "Verbunden mit dem Gefühl von Boden unter den Füßen, Zugehörigkeit und materieller Stabilität.",
+  "crystals": [
+   "Hämatit",
+   "Schwarzer Turmalin",
+   "Roter Jaspis"
+  ]
+ },
+ "CHAKRAS.1": {
+  "name": "Sakral",
+  "sanskrit": "Svadhisthana",
+  "theme": "Genuss und Kreativität",
+  "text": "Verbunden mit Gefühlen, Lebensfreude und Kreativität.",
+  "crystals": [
+   "Karneol",
+   "Sonnenstein",
+   "Orangencalcit"
+  ]
+ },
+ "CHAKRAS.2": {
+  "name": "Solarplexus",
+  "sanskrit": "Manipura",
+  "theme": "persönliche Kraft und Selbstvertrauen",
+  "text": "Verbunden mit Selbstwert, Willenskraft und der Fähigkeit zu handeln.",
+  "crystals": [
+   "Citrin",
+   "Tigerauge",
+   "Pyrit"
+  ]
+ },
+ "CHAKRAS.3": {
+  "name": "Herz",
+  "sanskrit": "Anahata",
+  "theme": "Liebe und Mitgefühl",
+  "text": "Verbunden mit Zuneigung, Vergebung und der Verbindung zu anderen.",
+  "crystals": [
+   "Rosenquarz",
+   "Grüner Aventurin",
+   "Rhodonit"
+  ]
+ },
+ "CHAKRAS.4": {
+  "name": "Kehle",
+  "sanskrit": "Vishuddha",
+  "theme": "Ausdruck und Wahrheit",
+  "text": "Verbunden mit ehrlicher Kommunikation und kreativem Ausdruck.",
+  "crystals": [
+   "Aquamarin",
+   "Sodalith",
+   "Türkis"
+  ]
+ },
+ "CHAKRAS.5": {
+  "name": "Drittes Auge",
+  "sanskrit": "Ajna",
+  "theme": "Intuition und Sicht",
+  "text": "Verbunden mit Intuition, Vorstellungskraft und innerer Klarheit.",
+  "crystals": [
+   "Amethyst",
+   "Lapislazuli",
+   "Fluorit"
+  ]
+ },
+ "CHAKRAS.6": {
+  "name": "Krone",
+  "sanskrit": "Sahasrara",
+  "theme": "Sinn und Spiritualität",
+  "text": "Verbunden mit einem Sinn im Leben und der Verbindung zu etwas Größerem.",
+  "crystals": [
+   "Bergkristall",
+   "Selenit",
+   "Howlith"
+  ]
+ },
+ "CHALLENGE_TEXT.0": "Herausforderung 0: Freiheit der Wahl — alle Wege stehen offen; die Einladung ist, bewusst zu entscheiden.",
+ "CHALLENGE_TEXT.1": "Dich behaupten, ohne Aggression oder Unterwerfung.",
+ "CHALLENGE_TEXT.2": "Übersensibilität und die Angst, zu missfallen, überwinden.",
+ "CHALLENGE_TEXT.3": "Dich mit Fokus ausdrücken, ohne dich zu verzetteln oder zu verstummen.",
+ "CHALLENGE_TEXT.4": "Disziplin finden, ohne starr zu werden.",
+ "CHALLENGE_TEXT.5": "Freiheit nutzen, ohne vor Verpflichtungen zu fliehen.",
+ "CHALLENGE_TEXT.6": "Fürsorglich sein, ohne zu kontrollieren, und Unvollkommenheit annehmen.",
+ "CHALLENGE_TEXT.7": "Vertrauen und dich öffnen, statt dich zurückzuziehen.",
+ "CHALLENGE_TEXT.8": "Ehrgeiz, Geld und persönliche Werte ins Gleichgewicht bringen.",
+ "CHOIR_NAMES.Anjos": "Engel",
+ "CHOIR_NAMES.Arcanjos": "Erzengel",
+ "CHOIR_NAMES.Dominações": "Herrschaften",
+ "CHOIR_NAMES.Potestades": "Mächte",
+ "CHOIR_NAMES.Principados": "Fürstentümer",
+ "CHOIR_NAMES.Querubins": "Cherubim",
+ "CHOIR_NAMES.Serafins": "Seraphim",
+ "CHOIR_NAMES.Tronos": "Throne",
+ "CHOIR_NAMES.Virtudes": "Gewalten",
+ "COMPAT_ADVICE": {
+  "high": "Ihr habt eine natürliche Verbundenheit. Die Einladung lautet, die Leichtigkeit nicht zur Bequemlichkeit werden zu lassen: Entdeckt weiter gemeinsam Neues.",
+  "mid": "Es gibt Stärken und Reibungspunkte. Ehrliche Gespräche über Erwartungen machen den ganzen Unterschied.",
+  "low": "Ihr seid sehr verschieden, und das kann ein Geschenk sein. Geduld und Neugier auf die Art des anderen verwandeln Reibung in Lernen."
+ },
+ "DAY_LINES.1": [
+  {
+   "title": "Fang an, bevor du bereit bist",
+   "phrase": "Heute ist Mut mehr wert als der perfekte Plan."
+  },
+  {
+   "title": "Der erste Schritt gehört dir",
+   "phrase": "Eine einfache Entscheidung kann einen ganzen Weg öffnen."
+  },
+  {
+   "title": "Ein Tag, um mit deinem Namen zu unterschreiben",
+   "phrase": "Zeig deine Idee: Sie ist stärker, als du denkst."
+  }
+ ],
+ "DAY_LINES.2": [
+  {
+   "title": "Die Kraft liegt in der Begegnung",
+   "phrase": "Hör mehr zu, als du sprichst: Die Antwort kommt durch jemanden."
+  },
+  {
+   "title": "Langsam ist auch ein Weg",
+   "phrase": "Heute ist Geduld eine Form von Intelligenz."
+  },
+  {
+   "title": "Ein Tag, um einander die Hand zu reichen",
+   "phrase": "Ein ehrliches Gespräch kann lösen, was die Eile verkompliziert hat."
+  }
+ ],
+ "DAY_LINES.3": [
+  {
+   "title": "Deine Stimme will Raum",
+   "phrase": "Sag es, schreib es, erschaffe es: Heute öffnet Ausdruck Türen."
+  },
+  {
+   "title": "Leichtigkeit ist eine Strategie",
+   "phrase": "Ein Lächeln kann lösen, was Ernst nicht erreicht."
+  },
+  {
+   "title": "Strahle, ohne um Erlaubnis zu fragen",
+   "phrase": "Teile etwas von dir mit der Welt."
+  }
+ ],
+ "DAY_LINES.4": [
+  {
+   "title": "Stein für Stein",
+   "phrase": "Ordne nur eine Sache und spür die Ruhe, die das bringt."
+  },
+  {
+   "title": "Heute braucht es Wurzeln",
+   "phrase": "Beständigkeit schlägt flüchtige Inspiration."
+  },
+  {
+   "title": "Erledigt ist besser als perfekt",
+   "phrase": "Bring zu Ende, was halb fertig ist."
+  }
+ ],
+ "DAY_LINES.5": [
+  {
+   "title": "Ändere ohne Angst die Richtung",
+   "phrase": "Die Überraschung von heute ist vielleicht ein verkleidetes Geschenk."
+  },
+  {
+   "title": "Öffne ein neues Fenster",
+   "phrase": "Probier etwas anderes aus, und sei es nur der Heimweg."
+  },
+  {
+   "title": "Freiheit mit Richtung",
+   "phrase": "Sag Ja zum Abenteuer, aber erinnere dich an dein Warum."
+  }
+ ],
+ "DAY_LINES.6": [
+  {
+   "title": "Liebe steckt im Detail",
+   "phrase": "Eine kleine Geste der Aufmerksamkeit bewirkt heute viel."
+  },
+  {
+   "title": "Sorg für die, die sorgen",
+   "phrase": "Setz dich selbst auf die Liste der Menschen, die Zuwendung verdienen."
+  },
+  {
+   "title": "Ein Tag, um das Zuhause zu harmonisieren",
+   "phrase": "Schönheit und Zuneigung verwandeln jeden Raum."
+  }
+ ],
+ "DAY_LINES.7": [
+  {
+   "title": "Die Stille kennt Antworten",
+   "phrase": "Werde langsamer: Deine Intuition spricht leise."
+  },
+  {
+   "title": "Schau nach innen",
+   "phrase": "Heute ist Verstehen mehr wert als Tun."
+  },
+  {
+   "title": "Ein Tag, um in die Tiefe zu gehen",
+   "phrase": "Lerne, beobachte und vertraue dem, was du fühlst."
+  }
+ ],
+ "DAY_LINES.8": [
+  {
+   "title": "Deine Kraft ist gefragt",
+   "phrase": "Entscheide mit Festigkeit und übernimm das Steuer."
+  },
+  {
+   "title": "Ein Tag zum Ernten",
+   "phrase": "Frühere Mühe kann jetzt zu Ergebnissen werden."
+  },
+  {
+   "title": "Denk groß, handle präzise",
+   "phrase": "Strategie und Fokus verwandeln Ziele in Erfolge."
+  }
+ ],
+ "DAY_LINES.9": [
+  {
+   "title": "Loslassen, um zu empfangen",
+   "phrase": "Heute etwas abzuschließen, macht Platz für Neues."
+  },
+  {
+   "title": "Vergebung ist Freiheit",
+   "phrase": "Lass los, was dich belastet: Du musst nicht alles tragen."
+  },
+  {
+   "title": "Sieh das große Ganze",
+   "phrase": "Großzügigkeit kommt vervielfacht zurück."
+  }
+ ],
+ "DAY_MASTER_TEXT.earth": "Dein Tagesmeister ist Erde: Du bist der sichere Hafen, der stützt und hält.",
+ "DAY_MASTER_TEXT.fire": "Dein Tagesmeister ist Feuer: Du erhellst, wärmst und inspirierst, wohin du auch gehst.",
+ "DAY_MASTER_TEXT.metal": "Dein Tagesmeister ist Metall: Du hast feste Werte, Klarheit und Gerechtigkeitssinn.",
+ "DAY_MASTER_TEXT.water": "Dein Tagesmeister ist Wasser: Du bist weise, anpassungsfähig und fühlst tief.",
+ "DAY_MASTER_TEXT.wood": "Dein Tagesmeister ist Holz: Du wächst dem Licht entgegen, biegsam und mit dem Wunsch, dich zu entwickeln.",
+ "ELEMENTS_TEXT.air": {
+  "name": "Luft",
+  "text": "Ideen, Kommunikation und Verbindungen. Viel Luft bringt geistige Beweglichkeit; wenig verlangt mehr Austausch."
+ },
+ "ELEMENTS_TEXT.earth": {
+  "name": "Erde",
+  "text": "Praxissinn, Beständigkeit und Verwirklichung. Viel Erde bringt Stabilität; wenig verlangt mehr Erdung."
+ },
+ "ELEMENTS_TEXT.fire": {
+  "name": "Feuer",
+  "text": "Begeisterung, Mut und Initiative. Viel Feuer bringt Leidenschaft; wenig verlangt mehr Wagemut."
+ },
+ "ELEMENTS_TEXT.water": {
+  "name": "Wasser",
+  "text": "Gefühl, Intuition und Empathie. Viel Wasser bringt Feingefühl; wenig verlangt, mehr auf das Herz zu hören."
+ },
+ "FIVE_ELEMENTS_TEXT.earth": {
+  "name": "Erde",
+  "text": "Stabilität, Fürsorge und Vertrauen. Sie bringt Mitte, Geduld und Praxissinn."
+ },
+ "FIVE_ELEMENTS_TEXT.fire": {
+  "name": "Feuer",
+  "text": "Leidenschaft, Freude und Charisma. Es bringt Wärme, Begeisterung und Glanz."
+ },
+ "FIVE_ELEMENTS_TEXT.metal": {
+  "name": "Metall",
+  "text": "Klarheit, Disziplin und Entschlossenheit. Es bringt Fokus, Gerechtigkeit und Präzision."
+ },
+ "FIVE_ELEMENTS_TEXT.water": {
+  "name": "Wasser",
+  "text": "Weisheit, Intuition und Anpassungsfähigkeit. Es bringt Tiefe und Fluss."
+ },
+ "FIVE_ELEMENTS_TEXT.wood": {
+  "name": "Holz",
+  "text": "Wachstum, Kreativität und Ausdehnung. Es bringt Weitblick und Lust auf Anfänge."
+ },
+ "HD_AUTHORITIES.egoManifested": {
+  "name": "Ego (manifestiert)",
+  "text": "Entscheide nach dem, was du wirklich willst und halten kannst. Hör darauf, was aus deinem Mund kommt, wenn du darüber sprichst."
+ },
+ "HD_AUTHORITIES.egoProjected": {
+  "name": "Ego (projiziert)",
+  "text": "Wenn du eingeladen wirst, frag dich: Ist das gut für mich? Dein echter Wunsch ist der Kompass."
+ },
+ "HD_AUTHORITIES.emotional": {
+  "name": "Emotional",
+  "text": "Entscheide nicht im Eifer des Moments. Lass die emotionale Welle vorüberziehen und entscheide mit Klarheit: Zeit ist deine Verbündete."
+ },
+ "HD_AUTHORITIES.lunar": {
+  "name": "Lunar",
+  "text": "Lass dir Zeit: Beobachte einen ganzen Mondzyklus lang, wie du dich mit der Entscheidung fühlst."
+ },
+ "HD_AUTHORITIES.mental": {
+  "name": "Umgebung (mental)",
+  "text": "Du hast keine feste innere Autorität: Sprich mit verschiedenen Menschen und achte auf Orte, an denen du dich wohlfühlst."
+ },
+ "HD_AUTHORITIES.sacral": {
+  "name": "Sakral",
+  "text": "Vertrau deiner Bauchantwort: einem begeisterten „Mhm“ oder einem ablehnenden „Hm-hm“, im gegenwärtigen Moment."
+ },
+ "HD_AUTHORITIES.selfProjected": {
+  "name": "Selbst-projiziert",
+  "text": "Sprich laut mit Menschen, denen du vertraust, und hör dir selbst zu: Deine Identität zeigt die richtige Richtung."
+ },
+ "HD_AUTHORITIES.splenic": {
+  "name": "Milz",
+  "text": "Deine Intuition spricht einmal, leise, im Moment. Hör auf dieses erste Signal von Sicherheit oder Warnung."
+ },
+ "HD_CENTERS.ajna": {
+  "name": "Ajna",
+  "theme": "Verstand und Konzepte",
+  "defined": "Deine Denkweise ist beständig und verlässlich.",
+  "open": "Dein Verstand ist flexibel und sieht viele Perspektiven; du musst dir nicht bei allem sicher sein."
+ },
+ "HD_CENTERS.g": {
+  "name": "G (Identität)",
+  "theme": "Identität, Liebe und Richtung",
+  "defined": "Du hast ein stabiles Gefühl dafür, wer du bist und wohin du gehst.",
+  "open": "Deine Identität ist fließend; die richtigen Orte und Menschen zeigen dir deine Richtung."
+ },
+ "HD_CENTERS.head": {
+  "name": "Kopf",
+  "theme": "Inspiration und Fragen",
+  "defined": "Du hast eine beständige Art, dich inspirieren zu lassen und Fragen zu stellen.",
+  "open": "Du lässt dich von den Ideen anderer inspirieren; achte darauf, keine Fragen zu tragen, die nicht deine sind."
+ },
+ "HD_CENTERS.heart": {
+  "name": "Herz (Ego)",
+  "theme": "Willenskraft und Selbstwert",
+  "defined": "Du hast beständige Willenskraft, um Versprechen zu halten.",
+  "open": "Du musst deinen Wert nicht beweisen; versprich nicht mehr, als deine Energie hergibt."
+ },
+ "HD_CENTERS.root": {
+  "name": "Wurzel",
+  "theme": "Druck und Antrieb",
+  "defined": "Du gehst beständig mit Druck um und hast deinen eigenen Rhythmus.",
+  "open": "Du spürst den Druck der Welt verstärkt; du musst nicht alles sofort lösen."
+ },
+ "HD_CENTERS.sacral": {
+  "name": "Sakral",
+  "theme": "Lebenskraft und Antwort",
+  "defined": "Du hast nachhaltige Energie für das, was dich begeistert.",
+  "open": "Deine Energie ist nicht konstant; erkenne, wann es genug ist, und ruh dich aus, bevor du ausbrennst."
+ },
+ "HD_CENTERS.solarPlexus": {
+  "name": "Solarplexus",
+  "theme": "Gefühle und Wellen",
+  "defined": "Du lebst in emotionalen Wellen; Klarheit kommt mit der Zeit.",
+  "open": "Du spürst die Gefühle anderer intensiv; achte darauf, was deins ist und was aus der Umgebung kommt."
+ },
+ "HD_CENTERS.spleen": {
+  "name": "Milz",
+  "theme": "Intuition, Wohlbefinden und Sicherheit",
+  "defined": "Deine Intuition und dein Sicherheitsgefühl sind beständig.",
+  "open": "Du spürst das Wohlbefinden von Umgebungen; halte nicht an dem fest, was dir nicht mehr dient."
+ },
+ "HD_CENTERS.throat": {
+  "name": "Kehle",
+  "theme": "Ausdruck und Manifestation",
+  "defined": "Du hast eine beständige Stimme und Ausdrucksweise.",
+  "open": "Dein Ausdruck ändert sich mit der Umgebung; erzwinge nicht, gehört zu werden, der richtige Moment kommt."
+ },
+ "HD_CROSS_ANGLES.juxtaposition": "Juxtaposition: Deine Bestimmung ist ein fester, sehr spezieller Weg.",
+ "HD_CROSS_ANGLES.left": "Linkswinkel: Deine Bestimmung entfaltet sich durch Begegnungen mit anderen Menschen.",
+ "HD_CROSS_ANGLES.right": "Rechtswinkel: Deine Bestimmung entfaltet sich vor allem auf deinem eigenen Weg.",
+ "HD_DEFINITIONS.none": "Keine Definition",
+ "HD_DEFINITIONS.quadrupleSplit": "Vierfach geteilt: Du brauchst Zeit, um alles zu integrieren.",
+ "HD_DEFINITIONS.single": "Einfache Definition: Du verarbeitest das Leben ganzheitlich und unabhängig.",
+ "HD_DEFINITIONS.split": "Geteilte Definition: Andere Menschen helfen, deine Teile zu verbinden.",
+ "HD_DEFINITIONS.tripleSplit": "Dreifach geteilt: Abwechslungsreiche Umgebungen und viele Menschen tun dir gut.",
+ "HD_GATES": [
+  "",
+  "Selbstausdruck",
+  "Richtung des Selbst",
+  "Ordnung",
+  "Formulierung",
+  "Feste Rhythmen",
+  "Reibung",
+  "Die Rolle des Selbst",
+  "Beitrag",
+  "Fokus",
+  "Verhalten des Selbst",
+  "Ideen",
+  "Vorsicht",
+  "Der Zuhörer",
+  "Kraftvolle Fähigkeiten",
+  "Extreme",
+  "Fähigkeiten",
+  "Meinungen",
+  "Korrektur",
+  "Wollen",
+  "Das Jetzt",
+  "Der Jäger",
+  "Offenheit",
+  "Assimilation",
+  "Rationalisierung",
+  "Geist des Selbst",
+  "Der Egoist",
+  "Fürsorge",
+  "Der Spieler",
+  "Beharrlichkeit",
+  "Anerkennung der Gefühle",
+  "Einfluss",
+  "Kontinuität",
+  "Rückzug",
+  "Kraft",
+  "Wandel",
+  "Krise",
+  "Freundschaft",
+  "Der Kämpfer",
+  "Provokation",
+  "Alleinsein",
+  "Kontraktion",
+  "Wachstum",
+  "Einsicht",
+  "Wachsamkeit",
+  "Der Sammler",
+  "Bestimmung des Selbst",
+  "Erkenntnis",
+  "Tiefe",
+  "Prinzipien",
+  "Werte",
+  "Schock",
+  "Stille",
+  "Anfänge",
+  "Ehrgeiz",
+  "Geist",
+  "Anregung",
+  "Intuitive Klarheit",
+  "Lebenskraft",
+  "Intimität",
+  "Annahme",
+  "Geheimnis",
+  "Detail",
+  "Zweifel",
+  "Verwirrung"
+ ],
+ "HD_LINES": [
+  {
+   "name": "Forscher",
+   "text": "braucht solide Grundlagen und Studium, um sich sicher zu fühlen"
+  },
+  {
+   "name": "Eremit",
+   "text": "hat natürliche Gaben und braucht Zeit allein, bis er gerufen wird"
+  },
+  {
+   "name": "Märtyrer",
+   "text": "lernt durch Versuch und Irrtum und entdeckt, was funktioniert"
+  },
+  {
+   "name": "Opportunist",
+   "text": "wächst durch ein Netz aus Beziehungen und Freunden"
+  },
+  {
+   "name": "Ketzer",
+   "text": "wird als jemand gesehen, der anderen praktische Lösungen bringt"
+  },
+  {
+   "name": "Rollenvorbild",
+   "text": "lebt in drei Phasen und wird zu einem Vorbild an Weisheit"
+  }
+ ],
+ "HD_TYPES.generator": {
+  "name": "Generator",
+  "summary": "Deine Lebenskraft baut die Welt, wenn du liebst, was du tust.",
+  "strategy": "Warten, um zu antworten",
+  "signature": "Zufriedenheit",
+  "notSelf": "Frustration",
+  "text": "Generatoren (etwa 37 %) haben ein definiertes Sakralzentrum: eine nachhaltige Energiequelle für Arbeit, die sie lieben. Wenn sie auf das Leben antworten, statt es zu erzwingen, finden sie Zufriedenheit und Meisterschaft."
+ },
+ "HD_TYPES.manifestingGenerator": {
+  "name": "Manifestierender Generator",
+  "summary": "Multitasking-Energie: Du antwortest schnell und überspringst Schritte.",
+  "strategy": "Warten, um zu antworten, dann informieren",
+  "signature": "Zufriedenheit",
+  "notSelf": "Frustration und Wut",
+  "text": "Manifestierende Generatoren (etwa 33 %) verbinden sakrale Energie mit der Fähigkeit, schnell zu handeln. Sie haben oft viele Interessen und finden Abkürzungen. Erst antworten und dann informieren erspart unnötige Neuanfänge."
+ },
+ "HD_TYPES.manifestor": {
+  "name": "Manifestor",
+  "summary": "Du bist gekommen, um anzustoßen und Wege zu öffnen.",
+  "strategy": "Informieren, bevor du handelst",
+  "signature": "Frieden",
+  "notSelf": "Wut",
+  "text": "Manifestoren (etwa 9 % der Menschen) haben die Energie, Dinge anzustoßen, ohne auf eine Einladung zu warten. Deine Wirkung ist groß; andere vor dem Handeln zu informieren, verringert Widerstand und bringt den Frieden, den du suchst."
+ },
+ "HD_TYPES.projector": {
+  "name": "Projektor",
+  "summary": "Du siehst andere klar und bist gekommen, um zu leiten.",
+  "strategy": "Auf die Einladung warten",
+  "signature": "Erfolg",
+  "notSelf": "Bitterkeit",
+  "text": "Projektoren (etwa 20 %) haben kein definiertes Sakralzentrum und arbeiten am besten, wenn sie die Energie anderer leiten und lenken. Werden sie erkannt und eingeladen, wird ihre Weisheit genutzt, und der Erfolg folgt."
+ },
+ "HD_TYPES.reflector": {
+  "name": "Reflektor",
+  "summary": "Du bist der Spiegel der Gemeinschaft: selten und feinfühlig.",
+  "strategy": "Für große Entscheidungen einen Mondzyklus (28 Tage) warten",
+  "signature": "Überraschung",
+  "notSelf": "Enttäuschung",
+  "text": "Reflektoren (etwa 1 %) haben alle Zentren offen. Sie nehmen ihre Umgebung auf und spiegeln sie und zeigen so, wie es der Gruppe geht. Der richtige Ort und die richtigen Menschen machen für dich den ganzen Unterschied."
+ },
+ "HOUSES_TEXT": [
+  {
+   "name": "1. Haus",
+   "theme": "Identität, Erscheinung und Anfänge"
+  },
+  {
+   "name": "2. Haus",
+   "theme": "Geld, Werte und Ressourcen"
+  },
+  {
+   "name": "3. Haus",
+   "theme": "Kommunikation, Lernen und Geschwister"
+  },
+  {
+   "name": "4. Haus",
+   "theme": "Zuhause, Familie und Wurzeln"
+  },
+  {
+   "name": "5. Haus",
+   "theme": "Kreativität, Romantik und Vergnügen"
+  },
+  {
+   "name": "6. Haus",
+   "theme": "Alltag, tägliche Arbeit und Wohlbefinden"
+  },
+  {
+   "name": "7. Haus",
+   "theme": "Partnerschaften und Beziehungen"
+  },
+  {
+   "name": "8. Haus",
+   "theme": "Intimität, Verwandlung und geteilte Ressourcen"
+  },
+  {
+   "name": "9. Haus",
+   "theme": "Reisen, Philosophie und höhere Bildung"
+  },
+  {
+   "name": "10. Haus",
+   "theme": "Karriere, Ansehen und Berufung"
+  },
+  {
+   "name": "11. Haus",
+   "theme": "Freunde, Gruppen und Träume"
+  },
+  {
+   "name": "12. Haus",
+   "theme": "das Unbewusste, Spiritualität und Rückzug"
+  }
+ ],
+ "ICHING.0.judgement": "Schöpferische Kraft am Werk: Bleib beharrlich und integer, und alles gedeiht.",
+ "ICHING.0.name": "Das Schöpferische",
+ "ICHING.1.judgement": "Empfangen und hingebungsvoll folgen bringt gute Früchte; erzwinge nichts.",
+ "ICHING.1.name": "Das Empfangende",
+ "ICHING.10.judgement": "Himmel und Erde in Harmonie: eine Zeit zum Aufblühen und Teilen.",
+ "ICHING.10.name": "Der Friede",
+ "ICHING.11.judgement": "Eine Zeit des Rückzugs; bewahre deine Werte und warte.",
+ "ICHING.11.name": "Die Stockung",
+ "ICHING.12.judgement": "Sich um ein gemeinsames Ideal zu vereinen, öffnet Wege.",
+ "ICHING.12.name": "Gemeinschaft mit Menschen",
+ "ICHING.13.judgement": "Fülle verlangt Großzügigkeit und Demut.",
+ "ICHING.13.name": "Der Besitz von Großem",
+ "ICHING.14.judgement": "Einfachheit bringt Gleichgewicht und zieht Unterstützung an.",
+ "ICHING.14.name": "Die Bescheidenheit",
+ "ICHING.15.judgement": "Ansteckende Freude bewegt Menschen; handle mit einem Ziel.",
+ "ICHING.15.name": "Die Begeisterung",
+ "ICHING.16.judgement": "Pass dich dem Moment an und folge dem, was richtig ist.",
+ "ICHING.16.name": "Die Nachfolge",
+ "ICHING.17.judgement": "Bring in Ordnung, was verdorben ist; Reparatur bringt Erneuerung.",
+ "ICHING.17.name": "Die Arbeit am Verdorbenen",
+ "ICHING.18.judgement": "Eine gute Phase nähert sich; nutze sie weise.",
+ "ICHING.18.name": "Die Annäherung",
+ "ICHING.19.judgement": "Beobachte in Ruhe; das Vorbild spricht lauter als Worte.",
+ "ICHING.19.name": "Die Betrachtung",
+ "ICHING.2.judgement": "Der Anfang ist chaotisch, aber fruchtbar; bitte um Hilfe und ordne dich.",
+ "ICHING.2.name": "Die Anfangsschwierigkeit",
+ "ICHING.20.judgement": "Stell dich dem Hindernis mit Festigkeit und Gerechtigkeit.",
+ "ICHING.20.name": "Das Durchbeißen",
+ "ICHING.21.judgement": "Schönheit zählt, doch das Wesen zählt mehr.",
+ "ICHING.21.name": "Die Anmut",
+ "ICHING.22.judgement": "Etwas zerfällt; kämpfe nicht dagegen, bereite den Neubeginn vor.",
+ "ICHING.22.name": "Die Zersplitterung",
+ "ICHING.23.judgement": "Das Licht kehrt zurück: Ein neuer Zyklus beginnt ganz natürlich.",
+ "ICHING.23.name": "Die Wiederkehr",
+ "ICHING.24.judgement": "Handle aufrichtig und ohne Hintergedanken.",
+ "ICHING.24.name": "Die Unschuld",
+ "ICHING.25.judgement": "Sammle Kraft und Wissen, bevor du handelst.",
+ "ICHING.25.name": "Des Großen Zähmungskraft",
+ "ICHING.26.judgement": "Achte darauf, was du nährst: Körper, Geist und Worte.",
+ "ICHING.26.name": "Die Ernährung",
+ "ICHING.27.judgement": "Die Last ist schwer; handle vorsichtig und such Halt.",
+ "ICHING.27.name": "Des Großen Übergewicht",
+ "ICHING.28.judgement": "In der Gefahr bleib aufrichtig und fließe wie Wasser.",
+ "ICHING.28.name": "Das Abgründige",
+ "ICHING.29.judgement": "Klarheit und Licht entstehen, wenn du dich auf das Wahre stützt.",
+ "ICHING.29.name": "Das Haftende",
+ "ICHING.3.judgement": "Lerne mit Demut; die aufrichtige Frage öffnet die Antwort.",
+ "ICHING.3.name": "Die Jugendtorheit",
+ "ICHING.30.judgement": "Gegenseitige Anziehung und Offenheit schaffen glückliche Verbindungen.",
+ "ICHING.30.name": "Die Einwirkung",
+ "ICHING.31.judgement": "Beständigkeit und Verbindlichkeit lassen Dinge bestehen.",
+ "ICHING.31.name": "Die Dauer",
+ "ICHING.32.judgement": "Sich zur rechten Zeit zurückzuziehen ist Weisheit, keine Niederlage.",
+ "ICHING.32.name": "Der Rückzug",
+ "ICHING.33.judgement": "Große Kraft verlangt gerechten, beherrschten Gebrauch.",
+ "ICHING.33.name": "Des Großen Macht",
+ "ICHING.34.judgement": "Rascher Fortschritt und Anerkennung; leuchte großzügig.",
+ "ICHING.34.name": "Der Fortschritt",
+ "ICHING.35.judgement": "Schütze dein Licht in schweren Zeiten; sei diskret.",
+ "ICHING.35.name": "Die Verfinsterung des Lichts",
+ "ICHING.36.judgement": "Jeder an seinem Platz bringt Harmonie ins Haus.",
+ "ICHING.36.name": "Die Sippe",
+ "ICHING.37.judgement": "Unterschiede bestehen; kleine Einigungen sind trotzdem möglich.",
+ "ICHING.37.name": "Der Gegensatz",
+ "ICHING.38.judgement": "Vor der Blockade halt an, denk nach und such Hilfe.",
+ "ICHING.38.name": "Das Hemmnis",
+ "ICHING.39.judgement": "Die Spannung löst sich; vergib und geh leicht weiter.",
+ "ICHING.39.name": "Die Befreiung",
+ "ICHING.4.judgement": "Warte zuversichtlich und bereite dich vor; der Moment wird kommen.",
+ "ICHING.4.name": "Das Warten",
+ "ICHING.40.judgement": "Jetzt zu vereinfachen bringt später Gewinn.",
+ "ICHING.40.name": "Die Minderung",
+ "ICHING.41.judgement": "Eine günstige Zeit, um zu wachsen und anderen zu helfen.",
+ "ICHING.41.name": "Die Mehrung",
+ "ICHING.42.judgement": "Entscheide klar und sprich die Wahrheit mit Festigkeit aus.",
+ "ICHING.42.name": "Der Durchbruch",
+ "ICHING.43.judgement": "Eine unerwartete Begegnung; beobachte, bevor du dich bindest.",
+ "ICHING.43.name": "Das Entgegenkommen",
+ "ICHING.44.judgement": "Menschen sammeln sich um eine starke Mitte.",
+ "ICHING.44.name": "Die Sammlung",
+ "ICHING.45.judgement": "Allmähliches, stetiges Wachstum, Schritt für Schritt.",
+ "ICHING.45.name": "Das Empordringen",
+ "ICHING.46.judgement": "Eine enge Zeit; bewahre den Glauben und sprich wenig.",
+ "ICHING.46.name": "Die Bedrängnis",
+ "ICHING.47.judgement": "Kehr zur Quelle zurück: Das Wesentliche nährt alles.",
+ "ICHING.47.name": "Der Brunnen",
+ "ICHING.48.judgement": "Notwendiger Wandel zur rechten Zeit bringt Erneuerung.",
+ "ICHING.48.name": "Die Umwälzung",
+ "ICHING.49.judgement": "Verwandlung und Nahrung für den Geist; pflege deine Talente.",
+ "ICHING.49.name": "Der Tiegel",
+ "ICHING.5.judgement": "Treib den Streit nicht auf die Spitze; such Vermittlung.",
+ "ICHING.5.name": "Der Streit",
+ "ICHING.50.judgement": "Ein Schock weckt auf; bleib ruhig und lerne.",
+ "ICHING.50.name": "Das Erregende",
+ "ICHING.51.judgement": "Werde still und ruhig: Ruhe bringt Klarheit.",
+ "ICHING.51.name": "Das Stillehalten",
+ "ICHING.52.judgement": "Langsamer, sicherer Fortschritt, wie ein wachsender Baum.",
+ "ICHING.52.name": "Die Entwicklung",
+ "ICHING.53.judgement": "Achte auf Erwartungen; respektiere den richtigen Zeitpunkt und die Rollen.",
+ "ICHING.53.name": "Das heiratende Mädchen",
+ "ICHING.54.judgement": "Fülle auf dem Höhepunkt: Genieße sie, ohne den Abstieg zu fürchten.",
+ "ICHING.54.name": "Die Fülle",
+ "ICHING.55.judgement": "Auf neuem Boden sei diskret, freundlich und aufmerksam.",
+ "ICHING.55.name": "Der Wanderer",
+ "ICHING.56.judgement": "Sanfte Beharrlichkeit dringt, wie der Wind, überall hindurch.",
+ "ICHING.56.name": "Das Sanfte",
+ "ICHING.57.judgement": "Geteilte Freude stärkt die Verbindungen.",
+ "ICHING.57.name": "Das Heitere",
+ "ICHING.58.judgement": "Löse Schranken auf und vereine, was getrennt war.",
+ "ICHING.58.name": "Die Auflösung",
+ "ICHING.59.judgement": "Gesunde Grenzen geben Form und Freiheit.",
+ "ICHING.59.name": "Die Beschränkung",
+ "ICHING.6.judgement": "Disziplin und gute Führung bündeln die Kräfte für ein Ziel.",
+ "ICHING.6.name": "Das Heer",
+ "ICHING.60.judgement": "Aufrichtigkeit erreicht selbst die verschlossensten Herzen.",
+ "ICHING.60.name": "Innere Wahrheit",
+ "ICHING.61.judgement": "Konzentriere dich auf Details und meide jetzt große Sprünge.",
+ "ICHING.61.name": "Des Kleinen Übergewicht",
+ "ICHING.62.judgement": "Alles ist an seinem Platz: Bleib aufmerksam, um es zu bewahren.",
+ "ICHING.62.name": "Nach der Vollendung",
+ "ICHING.63.judgement": "Fast geschafft: Sorgfalt und Geduld beim letzten Schritt.",
+ "ICHING.63.name": "Vor der Vollendung",
+ "ICHING.7.judgement": "Schließ dich denen an, die deine Werte teilen; Einheit macht stark.",
+ "ICHING.7.name": "Das Zusammenhalten",
+ "ICHING.8.judgement": "Kleine Schritte und Sanftheit bereiten große Ergebnisse vor.",
+ "ICHING.8.name": "Des Kleinen Zähmungskraft",
+ "ICHING.9.judgement": "Tritt behutsam und höflich auf, auch in der Nähe der Gefahr.",
+ "ICHING.9.name": "Das Auftreten",
+ "KARMIC_DEBT_TEXT.13": "Schuld 13: den Wert stetiger Arbeit lernen. Abkürzungen scheitern oft; Beständigkeit und Ordnung machen deinen Weg frei.",
+ "KARMIC_DEBT_TEXT.14": "Schuld 14: lernen, Freiheit maßvoll zu nutzen. Ausgewogenheit bei Genüssen und Treue zu deinen Entscheidungen bringen Stabilität.",
+ "KARMIC_DEBT_TEXT.16": "Schuld 16: lernen, das Ego mit Demut neu aufzubauen. Plötzliche Veränderungen laden dich ein, Illusionen loszulassen und ein wahreres Fundament zu finden.",
+ "KARMIC_DEBT_TEXT.19": "Schuld 19: lernen, Unabhängigkeit und Zusammenarbeit auszubalancieren. Um Hilfe zu bitten und andere einzubeziehen, macht deine Stärke noch größer.",
+ "KARMIC_LESSON_TEXT.1": "Initiative und Selbstvertrauen entwickeln, um selbstständig zu handeln.",
+ "KARMIC_LESSON_TEXT.2": "Geduld, Zusammenarbeit und Liebe zum Detail pflegen.",
+ "KARMIC_LESSON_TEXT.3": "Den Ausdruck befreien: sprechen, gestalten und zeigen, was du fühlst.",
+ "KARMIC_LESSON_TEXT.4": "Disziplin, Ordnung und Beständigkeit aufbauen.",
+ "KARMIC_LESSON_TEXT.5": "Dich ohne Angst für Veränderung und neue Erfahrungen öffnen.",
+ "KARMIC_LESSON_TEXT.6": "Emotionale Verantwortung übernehmen und Bindungen pflegen.",
+ "KARMIC_LESSON_TEXT.7": "Deiner Intuition vertrauen und tiefes Wissen suchen.",
+ "KARMIC_LESSON_TEXT.8": "Mit Geld, Macht und Autorität ausgewogen umgehen.",
+ "KARMIC_LESSON_TEXT.9": "Mitgefühl, Toleranz und Loslassen üben.",
+ "LEGAL.privacy": [
+  {
+   "title": "Zusammenfassung",
+   "text": "Deine Geburtsdaten bleiben auf deinem Handy. Wir verkaufen keine Daten und zeigen keine Werbung."
+  },
+  {
+   "title": "Was die App speichert",
+   "text": "Den Namen, das Geburtsdatum, die Geburtszeit und den Geburtsort, die du eingibst, die Personen, die du unter Beziehungen hinzufügst, deinen Deutungsverlauf und deine Einstellungen. Alles wird nur auf deinem Gerät gespeichert."
+  },
+  {
+   "title": "Anmeldung mit Google (optional)",
+   "text": "Wenn du dich mit Google anmeldest, erhält die App deinen Namen, deine E-Mail-Adresse, dein Foto und eine Kontokennung. Diese Daten bleiben auf deinem Handy. Die Kontokennung dient nur dazu, dein Abo zu verknüpfen, damit es auf einem anderen Gerät funktioniert."
+  },
+  {
+   "title": "Künstliche Intelligenz",
+   "text": "Wenn du die Synthese, „Frag das Orakel“ oder KI-Texte zur Kompatibilität nutzt, senden wir an unseren Server nur berechnete Ergebnisse (zum Beispiel „Schicksal 8, Sonne im Steinbock“), die Frage, die du geschrieben hast, und deinen Vornamen. Geburtsdatum, -zeit oder -ort senden wir nie. Der Server nutzt die API von Anthropic, um den Text zu schreiben, und speichert die Antwort bis zu 30 Tage im Cache, verknüpft mit einer zufälligen Gerätekennung."
+  },
+  {
+   "title": "Abos",
+   "text": "Zahlungen werden über Google Play oder den App Store abgewickelt und von RevenueCat verwaltet, das eine Kaufkennung erhält (anonym oder die Kennung deines Google-Kontos, wenn du angemeldet bist). Deine Kartendaten sehen wir nie."
+  },
+  {
+   "title": "Benachrichtigungen",
+   "text": "Die tägliche Erinnerung wird auf deinem Handy geplant. Wir senden keine Push-Nachrichten aus der Ferne und verfolgen deinen Standort nicht."
+  },
+  {
+   "title": "Deine Daten löschen",
+   "text": "Unter Menü → Profil und Einstellungen → „Alle meine Daten löschen“ wird sofort alles vom Gerät entfernt. Um die Löschung von Daten auf dem Server (KI-Cache) zu beantragen oder Fragen zu stellen, schreib uns an die Kontaktadresse auf der Store-Seite der App."
+  },
+  {
+   "title": "Deine Rechte (DSGVO und LGPD)",
+   "text": "Du kannst jederzeit über die Kontaktadresse Auskunft, Berichtigung oder Löschung personenbezogener Daten verlangen. Die App richtet sich nicht an Kinder unter 13 Jahren."
+  }
+ ],
+ "LEGAL.terms": [
+  {
+   "title": "Zweck",
+   "text": "Transzendentale Intelligenz bietet Inhalte zur Selbsterkenntnis und Unterhaltung auf Grundlage von Numerologie, Tarot, Astrologie und anderen symbolischen Traditionen. Die Deutungen sind keine garantierten Vorhersagen und ersetzen keine medizinische, psychologische, rechtliche oder finanzielle Beratung."
+  },
+  {
+   "title": "Nutzung der App",
+   "text": "Du darfst die App für persönliche Zwecke nutzen. Es ist nicht erlaubt, Texte und Bilder der App zu kopieren, weiterzuverkaufen oder zu verbreiten, ausgenommen die dafür gedachten Teilen-Karten."
+  },
+  {
+   "title": "Abo",
+   "text": "Einige Funktionen erfordern ein Abo. Preis, Laufzeit und Gratistest (falls vorhanden) werden vor dem Kauf angezeigt. Das Abo verlängert sich automatisch, bis es mindestens 24 Stunden vor Ende der Laufzeit in den Store-Einstellungen (Google Play oder App Store) gekündigt wird. Erstattungen richten sich nach den Regeln des Stores."
+  },
+  {
+   "title": "KI-Inhalte",
+   "text": "Einige Texte werden von künstlicher Intelligenz auf Grundlage deiner Ergebnisse geschrieben. Sie können Ungenauigkeiten enthalten und sollten als Denkanstoß gelesen werden, nicht als absolute Wahrheit."
+  },
+  {
+   "title": "Änderungen",
+   "text": "Wir können die App und diese Bedingungen aktualisieren. Wichtige Änderungen werden in der App angekündigt."
+  }
+ ],
+ "LENORMAND.0.meaning": "Neuigkeiten kommen, Bewegung und schnelle Entwicklungen.",
+ "LENORMAND.0.name": "Reiter",
+ "LENORMAND.1.meaning": "Kleines Glück, eine flüchtige Chance; ergreife sie.",
+ "LENORMAND.1.name": "Klee",
+ "LENORMAND.10.meaning": "Wiederholung, Streit oder große Anstrengung.",
+ "LENORMAND.10.name": "Rute",
+ "LENORMAND.11.meaning": "Gespräche, leichte Unruhe und Austausch.",
+ "LENORMAND.11.name": "Vögel",
+ "LENORMAND.12.meaning": "Ein Neubeginn, Unschuld und Leichtigkeit.",
+ "LENORMAND.12.name": "Kind",
+ "LENORMAND.13.meaning": "Achte auf Fallen; nutze Klugheit zu deinem Vorteil.",
+ "LENORMAND.13.name": "Fuchs",
+ "LENORMAND.14.meaning": "Kraft, Schutz und Ressourcen; persönliche Macht.",
+ "LENORMAND.14.name": "Bär",
+ "LENORMAND.15.meaning": "Hoffnung, Inspiration und Orientierung.",
+ "LENORMAND.15.name": "Sterne",
+ "LENORMAND.16.meaning": "Positiver Wandel und Erneuerung.",
+ "LENORMAND.16.name": "Störche",
+ "LENORMAND.17.meaning": "Treue Freundschaft und Verlässlichkeit.",
+ "LENORMAND.17.name": "Hund",
+ "LENORMAND.18.meaning": "Institutionen, Alleinsein und Weitblick.",
+ "LENORMAND.18.name": "Turm",
+ "LENORMAND.19.meaning": "Gesellschaftsleben, Veranstaltungen und Öffentlichkeit.",
+ "LENORMAND.19.name": "Park",
+ "LENORMAND.2.meaning": "Reisen, neue Horizonte und Ausdehnung.",
+ "LENORMAND.2.name": "Schiff",
+ "LENORMAND.20.meaning": "Ein Hindernis, das Geduld und Ausdauer verlangt.",
+ "LENORMAND.20.name": "Berg",
+ "LENORMAND.21.meaning": "Entscheidungen und Alternativen; wähle bewusst.",
+ "LENORMAND.21.name": "Wege",
+ "LENORMAND.22.meaning": "Verschleiß und kleine Verluste; schütze, was zählt.",
+ "LENORMAND.22.name": "Mäuse",
+ "LENORMAND.23.meaning": "Liebe, Zuneigung und Leidenschaft.",
+ "LENORMAND.23.name": "Herz",
+ "LENORMAND.24.meaning": "Verbindlichkeit, Vereinbarung und Partnerschaft.",
+ "LENORMAND.24.name": "Ring",
+ "LENORMAND.25.meaning": "Geheimnisse, Studium und verborgenes Wissen.",
+ "LENORMAND.25.name": "Buch",
+ "LENORMAND.26.meaning": "Nachrichten, Dokumente und schriftliche Kommunikation.",
+ "LENORMAND.26.name": "Brief",
+ "LENORMAND.27.meaning": "Du (oder eine wichtige männliche Person).",
+ "LENORMAND.27.name": "Herr",
+ "LENORMAND.28.meaning": "Du (oder eine wichtige weibliche Person).",
+ "LENORMAND.28.name": "Dame",
+ "LENORMAND.29.meaning": "Frieden, Reife und Harmonie.",
+ "LENORMAND.29.name": "Lilie",
+ "LENORMAND.3.meaning": "Zuhause, Familie, Sicherheit und Stabilität.",
+ "LENORMAND.3.name": "Haus",
+ "LENORMAND.30.meaning": "Erfolg, Energie und Klarheit.",
+ "LENORMAND.30.name": "Sonne",
+ "LENORMAND.31.meaning": "Anerkennung, Gefühle und Intuition.",
+ "LENORMAND.31.name": "Mond",
+ "LENORMAND.32.meaning": "Lösung, Öffnung und Gewissheit.",
+ "LENORMAND.32.name": "Schlüssel",
+ "LENORMAND.33.meaning": "Wohlstand, Geld und Fluss.",
+ "LENORMAND.33.name": "Fische",
+ "LENORMAND.34.meaning": "Stabilität, Sicherheit und Beständigkeit.",
+ "LENORMAND.34.name": "Anker",
+ "LENORMAND.35.meaning": "Verantwortung, Glaube und Lernen.",
+ "LENORMAND.35.name": "Kreuz",
+ "LENORMAND.4.meaning": "Langsames Wachstum, Wurzeln und Wohlbefinden.",
+ "LENORMAND.4.name": "Baum",
+ "LENORMAND.5.meaning": "Zweifel und vorübergehende Verwirrung; warte, bis es sich lichtet.",
+ "LENORMAND.5.name": "Wolken",
+ "LENORMAND.6.meaning": "Umwege, Komplikationen oder strategische Klugheit.",
+ "LENORMAND.6.name": "Schlange",
+ "LENORMAND.7.meaning": "Ende eines Zyklus und Verwandlung; etwas schließt sich.",
+ "LENORMAND.7.name": "Sarg",
+ "LENORMAND.8.meaning": "Ein Geschenk, Freude, eine Einladung und Freundlichkeit.",
+ "LENORMAND.8.name": "Blumenstrauß",
+ "LENORMAND.9.meaning": "Schnelle Schnitte, plötzliche Entscheidungen und Ernte.",
+ "LENORMAND.9.name": "Sense",
+ "LIBRARY.angel": {
+  "title": "Kabbalistischer Engel",
+  "what": "In der kabbalistischen Tradition gehen 72 Engel aus dem heiligen Namen (Shem HaMephorash) hervor. Jeder herrscht über etwa 5 Tage des Jahres und 20 Minuten jedes Tages.",
+  "origin": "Sie stammt aus der mittelalterlichen jüdischen Kabbala und wurde im Westen durch esoterische Traditionen der Renaissance und der Moderne bekannt.",
+  "howToRead": "Dein Geburtsengel zeigt Eigenschaften, die du pflegen kannst. Sein Psalm dient traditionell als Inspiration, seine Herrschaftsstunde als symbolischer Moment der Verbindung.",
+  "glossary": [
+   [
+    "Shem HaMephorash",
+    "Der „ausdrückliche Name“ aus 72 Teilen, aus dem die Engel hervorgehen."
+   ],
+   [
+    "Chor",
+    "Eine Gruppe von 8 Engeln (Seraphim, Cherubim…)."
+   ],
+   [
+    "Herrschaft",
+    "Die 20 Minuten des Tages, über die jeder Engel herrscht."
+   ]
+  ]
+ },
+ "LIBRARY.astrology": {
+  "title": "Astrologie",
+  "what": "Eine symbolische Deutung der Planetenstände im Moment deiner Geburt, gesehen von deinem Geburtsort aus. Das Geburtshoroskop zeigt deinen „persönlichen Himmel“.",
+  "origin": "In Mesopotamien entstanden und von Griechen, Arabern und Europäern weiterentwickelt, ist sie als Sprache der Symbole zu uns gekommen.",
+  "howToRead": "Beginne mit den Big 3: Sonne (Wesen), Mond (Gefühle) und Aszendent (wie du auftrittst). Schau dann Zeichen und Haus jedes Planeten an und die Aspekte zwischen ihnen.",
+  "glossary": [
+   [
+    "Zeichen",
+    "Einer der 12 Abschnitte des Tierkreises; der „Stil“."
+   ],
+   [
+    "Planet",
+    "Eine Funktion der Persönlichkeit; das „Was“."
+   ],
+   [
+    "Haus",
+    "Ein Lebensbereich; das „Wo“."
+   ],
+   [
+    "Aspekt",
+    "Der Winkel zwischen zwei Planeten; „wie sie miteinander sprechen“."
+   ],
+   [
+    "Aszendent",
+    "Das Zeichen, das bei deiner Geburt am Osthorizont aufstieg."
+   ],
+   [
+    "Transit",
+    "Ein aktueller Planet, der einen Punkt deines Horoskops berührt."
+   ],
+   [
+    "Solar",
+    "Das Horoskop des Moments, in dem die Sonne an jedem Geburtstag an ihre Geburtsposition zurückkehrt."
+   ]
+  ]
+ },
+ "LIBRARY.chakras": {
+  "title": "Chakren und Kristalle",
+  "what": "In der indischen Tradition sind Chakren sieben symbolische Energiezentren entlang der Wirbelsäule. Kristalle dienen als sichtbare Erinnerung an die Eigenschaften jedes Chakras.",
+  "origin": "Die Chakren stammen aus tantrischen Texten und dem indischen Yoga; die Verbindung mit Kristallen ist eine moderne Tradition.",
+  "howToRead": "Die App schlägt ein Fokus-Chakra nach dem schwächsten Element deines Horoskops und ein unterstützendes Chakra nach deinem Schicksal vor. Es ist eine symbolische Einladung, keine Gesundheitspraxis.",
+  "glossary": [
+   [
+    "Chakra",
+    "„Rad“ auf Sanskrit: ein symbolisches Energiezentrum."
+   ],
+   [
+    "Kristall",
+    "Ein Stein, der als Symbol und Erinnerung an eine Eigenschaft dient."
+   ]
+  ]
+ },
+ "LIBRARY.chinese": {
+  "title": "Chinesische Astrologie und Ba Zi",
+  "what": "Der chinesische Tierkreis verbindet jedes Jahr mit einem von 12 Tieren und einem der 5 Elemente. Ba Zi („acht Zeichen“) nutzt vier Säulen — Jahr, Monat, Tag und Stunde — für ein vollständigeres Bild.",
+  "origin": "Eine alte chinesische Tradition, verbunden mit dem lunisolaren Kalender und der Lehre der fünf Elemente (Wu Xing).",
+  "howToRead": "Das Jahrestier zeigt dein soziales Temperament. Im Ba Zi ist der Stamm der Tagessäule der Tagesmeister (dein Wesen), und das Gleichgewicht der Elemente zeigt, was reichlich vorhanden ist und was fehlt.",
+  "glossary": [
+   [
+    "Chinesisches Neujahr",
+    "Beginn des Mondjahres, zwischen dem 21. Januar und dem 20. Februar."
+   ],
+   [
+    "Himmelsstamm",
+    "Eines von 10 Symbolen, die mit den Elementen verbunden sind."
+   ],
+   [
+    "Erdzweig",
+    "Eines von 12 Symbolen, die mit den Tieren verbunden sind."
+   ],
+   [
+    "Tagesmeister",
+    "Das zentrale Element deines Ba Zi."
+   ],
+   [
+    "Li Chun",
+    "Frühlingsbeginn (~4. Februar), an dem das Ba-Zi-Jahr wechselt."
+   ]
+  ]
+ },
+ "LIBRARY.humanDesign": {
+  "title": "Human Design",
+  "what": "Ein System, das Astrologie, I Ging, Kabbala und Chakren in einer Körperkarte (Bodygraph) mit 9 Zentren verbindet. Es zeigt deinen Energietyp und wie du stimmige Entscheidungen triffst.",
+  "origin": "Es wurde 1987 von Ra Uru Hu vorgestellt und hat sich in den letzten Jahrzehnten weltweit verbreitet.",
+  "howToRead": "Beginne mit Typ und Strategie (wie du handelst). Dann die Autorität (wie du entscheidest). Farbige Zentren sind definiert (beständig); weiße sind offen (wo du von anderen lernst).",
+  "glossary": [
+   [
+    "Typ",
+    "Manifestor, Generator, Manifestierender Generator, Projektor oder Reflektor."
+   ],
+   [
+    "Strategie",
+    "Die Art zu handeln, die Widerstand verringert."
+   ],
+   [
+    "Autorität",
+    "Deine verlässliche Art, Entscheidungen zu treffen."
+   ],
+   [
+    "Profil",
+    "Eine Kombination aus zwei Linien, die deine Rolle beschreibt."
+   ],
+   [
+    "Tor",
+    "Einer von 64 Punkten, die von den Planeten aktiviert werden."
+   ],
+   [
+    "Kanal",
+    "Eine Verbindung zwischen zwei Toren, die zwei Zentren definiert."
+   ],
+   [
+    "Design",
+    "Positionen 88° Sonnenbogen vor der Geburt (die unbewusste Seite)."
+   ]
+  ]
+ },
+ "LIBRARY.iching": {
+  "title": "I Ging",
+  "what": "Das „Buch der Wandlungen“: 64 Hexagramme aus durchgehenden (Yang) und gebrochenen (Yin) Linien, die Situationen beschreiben und wie man in ihnen handelt.",
+  "origin": "Einer der ältesten Texte Chinas, über 3.000 Jahre alt, kommentiert von Konfuzius und der taoistischen Tradition.",
+  "howToRead": "Wirf sechsmal drei Münzen, von unten nach oben. Wandelnde Linien (6 oder 9) zeigen, was sich verändert, und bilden ein zweites Hexagramm: wohin die Lage führt.",
+  "glossary": [
+   [
+    "Hexagramm",
+    "Eine Figur aus 6 Linien; es gibt 64."
+   ],
+   [
+    "Trigramm",
+    "Ein halbes Hexagramm (3 Linien); es gibt 8."
+   ],
+   [
+    "Wandelnde Linie",
+    "Eine 6 oder 9, die sich in ihr Gegenteil verwandelt."
+   ]
+  ]
+ },
+ "LIBRARY.lenormand": {
+  "title": "Lenormand",
+  "what": "Ein Deck aus 36 Karten mit Alltagsbildern (Haus, Schiff, Herz…). Es ist direkt und praktisch: Die Karten werden in Kombination gelesen.",
+  "origin": "Benannt nach der französischen Kartenlegerin Marie-Anne Lenormand (19. Jahrhundert); in Brasilien als „Zigeunerdeck“ sehr beliebt.",
+  "howToRead": "Lies die Karten paarweise und in Folgen: Die erste gibt das Thema vor, die nächste beschreibt es genauer. In der Legung mit 9 Karten ist die Mitte das Hauptthema.",
+  "glossary": [
+   [
+    "Herr / Dame",
+    "Karten, die die fragende Person darstellen."
+   ],
+   [
+    "Kombination",
+    "Zwei Karten zusammen wie einen Satz lesen."
+   ]
+  ]
+ },
+ "LIBRARY.numerology": {
+  "title": "Numerologie",
+  "what": "Die symbolische Lehre der Zahlen aus deinem Namen und Geburtsdatum. Jede Zahl von 1 bis 9 (und die Meisterzahlen 11, 22 und 33) steht für einen Archetyp aus Eigenschaften und Lektionen.",
+  "origin": "Die pythagoreische Numerologie geht auf die Schulen des Pythagoras im alten Griechenland zurück, die in den Zahlen die Harmonie des Universums sahen. Die moderne Form wurde im 20. Jahrhundert populär.",
+  "howToRead": "Beginne mit dem Schicksal (Geburtsdatum): Es ist der Hauptweg. Der Ausdruck (voller Name) zeigt deine Talente; der Seelenwunsch (Vokale), was dein Herz bewegt; die Persönlichkeit (Konsonanten), wie andere dich sehen. Das Persönliche Jahr zeigt das Thema des Moments.",
+  "glossary": [
+   [
+    "Schicksal",
+    "Summe des Geburtsdatums; der große Lebensweg."
+   ],
+   [
+    "Ausdruck",
+    "Summe aller Buchstaben des Namens; deine Talente."
+   ],
+   [
+    "Seelenwunsch",
+    "Summe der Vokale; die Wünsche des Herzens."
+   ],
+   [
+    "Meisterzahl",
+    "11, 22 oder 33: intensive Schwingungen, die nicht reduziert werden."
+   ],
+   [
+    "Karmische Schuld",
+    "13, 14, 16 oder 19 im Lauf einer Rechnung: eine Lektion, die Aufmerksamkeit verlangt."
+   ],
+   [
+    "Karmische Lektion",
+    "Eine im Namen fehlende Zahl: eine Eigenschaft, die du entwickeln darfst."
+   ],
+   [
+    "Höhepunkt",
+    "Eine große Lebensphase mit eigenem Thema."
+   ]
+  ]
+ },
+ "LIBRARY.runes": {
+  "title": "Runen",
+  "what": "Ein altes nordisches Alphabet (Futhark) aus 24 Zeichen, jedes mit einer Bedeutung, die mit Natur und Alltag verbunden ist.",
+  "origin": "Von germanischen und nordischen Völkern zwischen dem 2. und 8. Jahrhundert als Schrift und Symbol genutzt.",
+  "howToRead": "Zieh eine Rune für einen schnellen Rat oder drei für Vergangenheit, Gegenwart und Weg. Umgekehrte Runen verlangen Aufmerksamkeit; manche sind symmetrisch und kehren sich nicht um.",
+  "glossary": [
+   [
+    "Futhark",
+    "Der Name des Alphabets, nach seinen ersten 6 Runen."
+   ],
+   [
+    "Ætt",
+    "Jede der 3 Gruppen von 8 Runen."
+   ]
+  ]
+ },
+ "LIBRARY.tarot": {
+  "title": "Tarot und persönliches Arkanum",
+  "what": "Das Tarot ist ein Deck aus 78 Karten: 22 Große Arkana (die großen Lebensthemen) und 56 Kleine Arkana (Alltagssituationen). Dein persönliches Arkanum ist die Karte, die mit deinem Geburtsdatum verbunden ist.",
+  "origin": "Die Karten entstanden im 15. Jahrhundert in Italien als Spiel und wurden ab dem 18. Jahrhundert zu einem symbolischen Werkzeug der Reflexion.",
+  "howToRead": "In einer Legung hat jede Position eine Bedeutung (Vergangenheit, Gegenwart, Zukunft…). Lies die Karte in ihrer Position, achte darauf, ob sie umgekehrt liegt, und suche die Geschichte, die die Karten gemeinsam erzählen.",
+  "glossary": [
+   [
+    "Große Arkana",
+    "Die 22 Karten der großen Themen, vom Narren bis zur Welt."
+   ],
+   [
+    "Kleine Arkana",
+    "Die 56 Karten der Stäbe, Kelche, Schwerter und Münzen."
+   ],
+   [
+    "Umgekehrte Karte",
+    "Blockierte, nach innen gerichtete oder übermäßige Energie."
+   ],
+   [
+    "Legung",
+    "Eine Anordnung von Karten, um eine Frage zu beantworten."
+   ]
+  ]
+ },
+ "MAJOR_ARCANA.0": {
+  "name": "Der Narr",
+  "keywords": [
+   "Anfang",
+   "Freiheit",
+   "Vertrauen"
+  ],
+  "summary": "Spring mit Vertrauen: Der Weg zeigt sich beim Gehen.",
+  "upright": "Neuanfänge, Spontaneität und Vertrauen ins Unbekannte. Ein Abenteuer ruft, und Leichtigkeit ist dein bestes Gepäck.",
+  "reversed": "Impulsivität oder Angst vor Risiko. Schau, wohin du trittst, bevor du springst, oder bemerke, was dich zurückhält.",
+  "personal": "Als persönliches Arkanum spricht der Narr von einer freien, neugierigen und originellen Seele. Du lernst meist durch Erfahrung und erfindest dich oft neu. Deine Herausforderung ist, deiner Freiheit eine Richtung zu geben, ohne das Staunen zu verlieren."
+ },
+ "MAJOR_ARCANA.1": {
+  "name": "Der Magier",
+  "keywords": [
+   "persönliche Kraft",
+   "Geschick",
+   "Manifestation"
+  ],
+  "summary": "Du hast die Werkzeuge: Jetzt ist die Zeit, sie zu nutzen.",
+  "upright": "Talent, Fokus und die Fähigkeit, Ideen Wirklichkeit werden zu lassen. Alles, was du brauchst, liegt schon auf dem Tisch.",
+  "reversed": "Zerstreute Energie, Zweifel am eigenen Talent oder Geschick, das täuscht. Bring Absicht und Handeln in Einklang.",
+  "personal": "Als persönliches Arkanum zeigt der Magier jemanden Einfallsreichen, Kommunikativen und Geschickten. Du lernst schnell und bringst Dinge ins Rollen. Deine Herausforderung ist, diese Kraft mit Integrität und Beständigkeit zu nutzen."
+ },
+ "MAJOR_ARCANA.10": {
+  "name": "Das Rad des Schicksals",
+  "keywords": [
+   "Zyklen",
+   "Wandel",
+   "Schicksal"
+  ],
+  "summary": "Das Rad dreht sich: Pass dich an und nutze die Bewegung.",
+  "upright": "Wandel, Gelegenheit und neue Zyklen. Was festsaß, kommt in Bewegung.",
+  "reversed": "Widerstand gegen Veränderung oder das Gefühl, Pech zu haben. Auch schwere Zyklen gehen vorbei.",
+  "personal": "Als persönliches Arkanum zeigt das Rad ein Leben mit vielen Zyklen und Wendungen. Du erfindest dich neu und findest Chancen im Wandel. Deine Herausforderung ist, der Bewegung zu vertrauen, ohne sie kontrollieren zu wollen."
+ },
+ "MAJOR_ARCANA.11": {
+  "name": "Die Kraft",
+  "keywords": [
+   "Mut",
+   "innere Meisterschaft",
+   "Mitgefühl"
+  ],
+  "summary": "Wahre Stärke ist sanft und fest zugleich.",
+  "upright": "Mut, Geduld und emotionale Meisterschaft. Du gewinnst durch Ruhe, nicht durch Gewalt.",
+  "reversed": "Unsicherheit, Ausbrüche oder Druck auf dich selbst. Sei freundlich zu deinen eigenen Ängsten.",
+  "personal": "Als persönliches Arkanum zeigt die Kraft jemanden Mutigen, Widerstandsfähigen und Anziehenden, der Instinkte in schöpferische Energie verwandeln kann. Deine Herausforderung ist, Stärke nicht mit Kontrolle zu verwechseln."
+ },
+ "MAJOR_ARCANA.12": {
+  "name": "Der Gehängte",
+  "keywords": [
+   "Pause",
+   "neue Perspektive",
+   "Hingabe"
+  ],
+  "summary": "Halt an, wechsle den Blickwinkel und sieh, was dir entgangen ist.",
+  "upright": "Fruchtbares Warten, bewusstes Opfer und ein Wechsel der Perspektive. Nicht alles löst sich durch Handeln.",
+  "reversed": "Stillstand, Opferhaltung oder Widerstand gegen das Loslassen. Manchmal ist Annahme der Ausweg.",
+  "personal": "Als persönliches Arkanum zeigt der Gehängte jemanden, der die Welt auf einzigartige Weise sieht, mit Feingefühl und Hingabe. Deine Herausforderung ist, dich nicht zu sehr aufzuopfern."
+ },
+ "MAJOR_ARCANA.13": {
+  "name": "Der Tod",
+  "keywords": [
+   "Verwandlung",
+   "Ende eines Zyklus",
+   "Erneuerung"
+  ],
+  "summary": "Etwas endet, damit etwas Besseres beginnen kann.",
+  "upright": "Tiefe Verwandlung und notwendige Abschlüsse. Es geht nicht um den körperlichen Tod, sondern um Wiedergeburt.",
+  "reversed": "Festhalten an dem, was vorbei ist. Widerstand gegen das Ende verlängert nur den Übergang.",
+  "personal": "Als persönliches Arkanum zeigt die Karte 13 jemanden mit großer Wandlungskraft, der gestärkt aus Krisen hervorgeht. Du gehst in die Tiefe. Deine Herausforderung ist, leicht loszulassen."
+ },
+ "MAJOR_ARCANA.14": {
+  "name": "Die Mäßigkeit",
+  "keywords": [
+   "Gleichgewicht",
+   "Geduld",
+   "Integration"
+  ],
+  "summary": "Das rechte Maß verwandelt alles.",
+  "upright": "Maßhalten, Harmonie und emotionale Heilung. Verbinde Gegensätze in Ruhe und finde die Mitte.",
+  "reversed": "Übermaß, Hast oder Ungleichgewicht. Kehr zu deinem eigenen Rhythmus zurück.",
+  "personal": "Als persönliches Arkanum zeigt die Mäßigkeit jemanden Versöhnlichen, Geduldigen und Begabten darin, Menschen und Situationen in Einklang zu bringen. Deine Herausforderung ist, dich nicht auszulöschen, um den Frieden zu wahren."
+ },
+ "MAJOR_ARCANA.15": {
+  "name": "Der Teufel",
+  "keywords": [
+   "Begierde",
+   "Bindung",
+   "Macht"
+  ],
+  "summary": "Schau direkt auf das, was dich festhält.",
+  "upright": "Starke Begierden, Ehrgeiz und Bindungen. Erkenne, was dich steuert, um deine Wahl zurückzugewinnen.",
+  "reversed": "Befreiung von Mustern, Gewohnheiten oder Beziehungen, die belastet haben. Die Ketten waren locker.",
+  "personal": "Als persönliches Arkanum zeigt der Teufel jemanden Anziehenden, Ehrgeizigen und Intensiven, mit großer materieller und schöpferischer Kraft. Deine Herausforderung ist, diese Macht zu nutzen, ohne von ihr beherrscht zu werden."
+ },
+ "MAJOR_ARCANA.16": {
+  "name": "Der Turm",
+  "keywords": [
+   "Umbruch",
+   "Offenbarung",
+   "Befreiung"
+  ],
+  "summary": "Was fällt, macht Platz für die Wahrheit.",
+  "upright": "Plötzlicher Wandel, Offenbarungen und der Einsturz brüchiger Strukturen. Manchmal schmerzhaft, aber befreiend.",
+  "reversed": "Einer unvermeidlichen Veränderung ausweichen oder nach dem Fall neu aufbauen. Nimm es an und fang neu an.",
+  "personal": "Als persönliches Arkanum weist der Turm auf jemanden hin, der gekommen ist, um Muster zu brechen und Wahrheiten ans Licht zu bringen. Du erlebst prägende Wendepunkte. Deine Herausforderung ist, auf echtem Fundament zu bauen."
+ },
+ "MAJOR_ARCANA.17": {
+  "name": "Der Stern",
+  "keywords": [
+   "Hoffnung",
+   "Inspiration",
+   "Heilung"
+  ],
+  "summary": "Nach dem Sturm weist das Licht wieder den Weg.",
+  "upright": "Hoffnung, Erneuerung und Vertrauen in die Zukunft. Eine Zeit, wieder zu träumen und deinen Sinn wiederzufinden.",
+  "reversed": "Entmutigung oder Glaubensverlust. Dein Licht ist nicht erloschen: Es wartet darauf, dass du aufschaust.",
+  "personal": "Als persönliches Arkanum zeigt der Stern einen inspirierenden, feinfühligen und großzügigen Menschen, der andere zum Leuchten bringt. Deine Herausforderung ist, an dich mit demselben Vertrauen zu glauben, das du in die Welt setzt."
+ },
+ "MAJOR_ARCANA.18": {
+  "name": "Der Mond",
+  "keywords": [
+   "Intuition",
+   "Träume",
+   "Ungewissheit"
+  ],
+  "summary": "Nicht alles ist, wie es scheint: Vertrau deinem Instinkt.",
+  "upright": "Fantasie, Träume und neblige Wege. Folge deiner Intuition, aber prüfe die Fakten.",
+  "reversed": "Die Verwirrung lichtet sich oder Ängste werden angeschaut. Die Klarheit kehrt zurück.",
+  "personal": "Als persönliches Arkanum weist der Mond auf jemanden sehr Intuitiven, Fantasievollen und für das Unsichtbare Empfänglichen hin, mit künstlerischem Talent. Deine Herausforderung ist, dich nicht in eigenen Fantasien und Ängsten zu verlieren."
+ },
+ "MAJOR_ARCANA.19": {
+  "name": "Die Sonne",
+  "keywords": [
+   "Freude",
+   "Erfolg",
+   "Lebenskraft"
+  ],
+  "summary": "Strahle: Heute ist das Leben auf deiner Seite.",
+  "upright": "Freude, Klarheit, Erfolg und Wärme. Eines der besten Zeichen im Tarot.",
+  "reversed": "Glanz vorübergehend getrübt oder übertriebener Optimismus. Die Sonne ist trotzdem da.",
+  "personal": "Als persönliches Arkanum zeigt die Sonne jemanden Strahlenden, Kreativen und Großzügigen, der ganz natürlich Wärme verbreitet. Deine Herausforderung ist, zu leuchten, ohne Publikum zu brauchen."
+ },
+ "MAJOR_ARCANA.2": {
+  "name": "Die Hohepriesterin",
+  "keywords": [
+   "Intuition",
+   "Geheimnis",
+   "innere Weisheit"
+  ],
+  "summary": "Die Antwort liegt in der Stille, nicht im Lärm.",
+  "upright": "Intuition, verborgenes Wissen und Geduld. Beobachte, bevor du handelst; nicht alles muss jetzt gesagt werden.",
+  "reversed": "Abgeschnitten von der Intuition, Geheimnisse oder zu viel Zurückhaltung. Hör wieder auf deine innere Stimme.",
+  "personal": "Als persönliches Arkanum weist die Hohepriesterin auf einen intuitiven, zurückhaltenden und tiefen Menschen hin, der sich zu Studium und Geheimnissen hingezogen fühlt. Deine Herausforderung ist, dem zu vertrauen, was du weißt, und deine Weisheit zu teilen."
+ },
+ "MAJOR_ARCANA.20": {
+  "name": "Das Gericht",
+  "keywords": [
+   "Erwachen",
+   "Berufung",
+   "Wiedergeburt"
+  ],
+  "summary": "Ein innerer Ruf wartet auf deine Antwort.",
+  "upright": "Erneuerung, ehrliche Bilanz und Bestimmung. Zeit, den Ruf zu hören und einen neuen Schritt zu gehen.",
+  "reversed": "Harte Selbstkritik oder Angst vor Veränderung. Vergib der Vergangenheit, um weiterzugehen.",
+  "personal": "Als persönliches Arkanum zeigt das Gericht jemanden mit Sendungsbewusstsein, der sich und andere wecken kann. Deine Herausforderung ist, nicht hart zu urteilen, auch nicht über dich selbst."
+ },
+ "MAJOR_ARCANA.21": {
+  "name": "Die Welt",
+  "keywords": [
+   "Vollendung",
+   "Ganzheit",
+   "Abschluss"
+  ],
+  "summary": "Ein Zyklus schließt sich: Feiere die Reise.",
+  "upright": "Erfüllung, Integration und das Gefühl einer erfüllten Aufgabe. Türen öffnen sich zu einer neuen Stufe.",
+  "reversed": "Es fehlt noch etwas, um den Zyklus zu schließen. Beende ihn liebevoll, bevor du einen neuen beginnst.",
+  "personal": "Als persönliches Arkanum zeigt die Welt jemanden Ganzen, Vielseitigen und Weltoffenen, der sich überall zu Hause fühlt. Deine Herausforderung ist anzunehmen, dass die Reise nie wirklich endet."
+ },
+ "MAJOR_ARCANA.3": {
+  "name": "Die Herrscherin",
+  "keywords": [
+   "Fülle",
+   "Kreativität",
+   "Fürsorge"
+  ],
+  "summary": "Alles, was du mit Liebe pflegst, blüht auf.",
+  "upright": "Fruchtbare Ideen, Schönheit, Genuss und Wachstum. Eine Zeit zum Erschaffen, Nähren und Genießen.",
+  "reversed": "Kreative Blockade, Selbstvernachlässigung oder Abhängigkeit. Sorge wieder zärtlich für dich.",
+  "personal": "Als persönliches Arkanum zeigt die Herrscherin jemanden Kreativen, Liebevollen und Begabten darin, Dinge wachsen zu lassen. Du hast oft Sinn für Ästhetik und Ausstrahlung. Deine Herausforderung ist, zu nähren, ohne zu erdrücken."
+ },
+ "MAJOR_ARCANA.4": {
+  "name": "Der Herrscher",
+  "keywords": [
+   "Struktur",
+   "Autorität",
+   "Stabilität"
+  ],
+  "summary": "Ordne dein Reich: Struktur macht frei.",
+  "upright": "Führung, Ordnung und Schutz. Setz klare Regeln und übernimm Verantwortung für deine Entscheidungen.",
+  "reversed": "Starrheit, Autoritarismus oder fehlende Grenzen. Bring Festigkeit und Flexibilität ins Gleichgewicht.",
+  "personal": "Als persönliches Arkanum zeigt der Herrscher jemanden, der berufen ist zu führen, zu ordnen und zu schützen. Du vermittelst Sicherheit. Deine Herausforderung ist, Autorität mit Zuhören und Offenheit auszuüben."
+ },
+ "MAJOR_ARCANA.5": {
+  "name": "Der Hierophant",
+  "keywords": [
+   "Lehre",
+   "Tradition",
+   "Rat"
+  ],
+  "summary": "Such, oder gib, guten Rat.",
+  "upright": "Weisheit, Werte, Mentoren und überlieferte Wege. Von denen zu lernen, die vorausgegangen sind, hilft sehr.",
+  "reversed": "Dogmatismus oder ziellose Rebellion. Hinterfrage Regeln, aber mit einem Ziel.",
+  "personal": "Als persönliches Arkanum weist der Hierophant auf jemanden hin, der lehren, beraten und Werte weitergeben soll. Du suchst in allem einen Sinn. Deine Herausforderung ist, zu leiten, ohne Wahrheiten aufzuzwingen."
+ },
+ "MAJOR_ARCANA.6": {
+  "name": "Die Liebenden",
+  "keywords": [
+   "Wahl",
+   "Liebe",
+   "Einklang"
+  ],
+  "summary": "Wähle mit einem Herzen, das deinen Werten treu ist.",
+  "upright": "Verbindung, wichtige Entscheidungen und Harmonie. Eine Herzensentscheidung steht bevor.",
+  "reversed": "Unentschlossenheit, fehlender Einklang oder eine unausgewogene Beziehung. Kehr zu deinen Werten zurück, um zu wählen.",
+  "personal": "Als persönliches Arkanum zeigen die Liebenden jemanden, der feinfühlig ist für Beziehungen, Schönheit und bedeutsame Entscheidungen. Du lebst die Liebe intensiv. Deine Herausforderung ist, ohne Verlustangst zu entscheiden."
+ },
+ "MAJOR_ARCANA.7": {
+  "name": "Der Wagen",
+  "keywords": [
+   "Sieg",
+   "Richtung",
+   "Entschlossenheit"
+  ],
+  "summary": "Halt die Zügel: Der Sieg kommt mit Fokus.",
+  "upright": "Fortschritt, Eroberung und Willenskraft. Du kannst gegensätzliche Kräfte auf dein Ziel lenken.",
+  "reversed": "Verlorene Richtung, Hast oder widerstreitende Kräfte. Halt an, korrigiere den Kurs und fahr weiter.",
+  "personal": "Als persönliches Arkanum zeigt der Wagen jemanden Entschlossenen, Ehrgeizigen und Zielstrebigen. Du überwindest Hindernisse mit Biss. Deine Herausforderung ist zu wissen, wohin du willst, bevor du beschleunigst."
+ },
+ "MAJOR_ARCANA.8": {
+  "name": "Die Gerechtigkeit",
+  "keywords": [
+   "Gleichgewicht",
+   "Wahrheit",
+   "Verantwortung"
+  ],
+  "summary": "Was gerecht ist, findet seinen Platz.",
+  "upright": "Klarheit, ethische Entscheidungen und Konsequenzen. Sei ehrlich zu dir und zu anderen.",
+  "reversed": "Ungerechtigkeit, Selbsttäuschung oder aufgeschobene Entscheidungen. Sieh den Tatsachen mutig ins Auge.",
+  "personal": "Als persönliches Arkanum zeigt die Gerechtigkeit jemanden mit starkem ethischem Sinn, rational und ausgeglichen. Du trittst für das Richtige ein. Deine Herausforderung ist, Gerechtigkeit mit Mitgefühl zu verbinden, auch dir selbst gegenüber."
+ },
+ "MAJOR_ARCANA.9": {
+  "name": "Der Eremit",
+  "keywords": [
+   "Innenschau",
+   "Suche",
+   "inneres Licht"
+  ],
+  "summary": "Zieh dich zurück, um klarer zu sehen.",
+  "upright": "Pause, Besinnung und Sinnsuche. Deine Laterne erhellt den nächsten Schritt, nicht den ganzen Weg.",
+  "reversed": "Zu viel Rückzug oder Flucht vor der Innenschau. Bring Alleinsein und Gesellschaft ins Gleichgewicht.",
+  "personal": "Als persönliches Arkanum zeigt der Eremit eine nachdenkliche, weise und unabhängige Seele. Du findest Antworten auf eigene Faust. Deine Herausforderung ist, dich nicht zu verschließen und dein Licht andere leiten zu lassen."
+ },
+ "MINOR_MEANINGS.cups": [
+  [
+   "Eine neue Liebe oder emotionale Öffnung.",
+   "Blockierte Gefühle oder Bedürftigkeit; kümmere dich um dein Herz."
+  ],
+  [
+   "Verbindung, Partnerschaft und gegenseitige Zuneigung.",
+   "Missklang oder Ungleichgewicht in der Beziehung."
+  ],
+  [
+   "Freundschaft, Feiern und geteilte Freude.",
+   "Übermaß oder Klatsch in der Gruppe."
+  ],
+  [
+   "Langeweile oder Innenschau; achte darauf, was dir angeboten wird.",
+   "Neues Interesse erwacht nach der Teilnahmslosigkeit."
+  ],
+  [
+   "Trauer über einen Verlust; einige Kelche stehen noch.",
+   "Annahme und emotionaler Neubeginn."
+  ],
+  [
+   "Nostalgie, süße Erinnerungen und Unschuld.",
+   "In der Vergangenheit festhängen; lebe die Gegenwart."
+  ],
+  [
+   "Viele Möglichkeiten und Fantasien; wähle mit beiden Füßen auf dem Boden.",
+   "Klarheit nach der Verwirrung."
+  ],
+  [
+   "Zurücklassen, was nicht mehr nährt.",
+   "Angst zu gehen oder Rückkehr zu dem, was vorbei ist."
+  ],
+  [
+   "Zufriedenheit und erfüllte Wünsche.",
+   "Oberflächliche Zufriedenheit oder Übermaß."
+  ],
+  [
+   "Harmonie in der Familie und emotionales Glück.",
+   "Spannungen zu Hause oder idealisierte Erwartungen."
+  ],
+  [
+   "Eine liebevolle Nachricht, Feingefühl und Kreativität.",
+   "Emotionale Unreife oder Unsicherheit."
+  ],
+  [
+   "Ein romantischer Antrag, eine Einladung und Charme.",
+   "Leere Versprechen oder Idealisierung."
+  ],
+  [
+   "Empathie, Intuition und Fürsorge.",
+   "Übersensibilität oder emotionale Abhängigkeit."
+  ],
+  [
+   "Emotionales Gleichgewicht und Weisheit des Herzens.",
+   "Unterdrückte Gefühle oder Manipulation."
+  ]
+ ],
+ "MINOR_MEANINGS.pentacles": [
+  [
+   "Eine konkrete neue Chance: Arbeit, Geld oder Wohlbefinden im Alltag.",
+   "Eine verpasste oder schlecht geplante Chance."
+  ],
+  [
+   "Mehrere Anforderungen flexibel jonglieren.",
+   "Überlastung und Unordnung."
+  ],
+  [
+   "Teamarbeit und Anerkennung von Können.",
+   "Fehlende Zusammenarbeit oder schlampige Arbeit."
+  ],
+  [
+   "Sicherheit und Sparen; Vorsicht vor Anhaften.",
+   "Großzügigkeit oder unkontrollierte Ausgaben."
+  ],
+  [
+   "Eine Zeit des Mangels; bitte um Hilfe und nimm sie an.",
+   "Erholung nach einer engen Phase."
+  ],
+  [
+   "Großzügigkeit, fairer Austausch und Unterstützung.",
+   "Schulden oder Hilfe mit Bedingungen."
+  ],
+  [
+   "Geduld: Die Ernte wächst.",
+   "Ungeduld mit langsamen Ergebnissen."
+  ],
+  [
+   "Hingabe, Lernen und Verfeinerung.",
+   "Perfektionismus oder zielloses Arbeiten."
+  ],
+  [
+   "Unabhängigkeit und verdienter Komfort.",
+   "Finanzielle Abhängigkeit oder Überarbeitung."
+  ],
+  [
+   "Erbe, Familie und dauerhafter Wohlstand.",
+   "Erbstreit oder Unbeständigkeit."
+  ],
+  [
+   "Lernen, neue Fähigkeiten und praktische Chancen.",
+   "Aufschieben oder fehlender Fokus."
+  ],
+  [
+   "Ausdauer, Methode und Verlässlichkeit.",
+   "Stillstand oder sinnlose Routine."
+  ],
+  [
+   "Praktische Fürsorge, Fülle und Großzügigkeit.",
+   "Ungleichgewicht zwischen Arbeit und Privatleben."
+  ],
+  [
+   "Materieller Erfolg und beständige Führung.",
+   "Materialismus oder Sturheit."
+  ]
+ ],
+ "MINOR_MEANINGS.swords": [
+  [
+   "Geistige Klarheit und eine Wahrheit, die den Zweifel durchschneidet.",
+   "Verwirrung oder Worte als Waffen."
+  ],
+  [
+   "Patt: eine aus Angst aufgeschobene Entscheidung.",
+   "Die Entscheidung wird unausweichlich; sieh die Fakten an."
+  ],
+  [
+   "Seelischer Schmerz, der anerkannt werden will.",
+   "Heilung und Vergebung beginnen."
+  ],
+  [
+   "Ruhe und geistige Erholung.",
+   "Unruhe; kehr langsam zum Handeln zurück."
+  ],
+  [
+   "Ein Konflikt, den niemand wirklich gewinnt.",
+   "Versöhnung oder den Kampf hinter dir lassen."
+  ],
+  [
+   "Übergang in ruhigere Gewässer.",
+   "Widerstand, weiterzugehen."
+  ],
+  [
+   "Strategie und Diskretion; Vorsicht vor Abkürzungen.",
+   "Wahrheiten kommen ans Licht."
+  ],
+  [
+   "Sich von einschränkenden Gedanken gefangen fühlen.",
+   "Befreiung: Die Fesseln waren schwächer, als sie schienen."
+  ],
+  [
+   "Angst und Sorgen, die nachts wachsen.",
+   "Erleichterung; die Angst war größer als das Problem."
+  ],
+  [
+   "Ein schmerzhaftes Ende eines Zyklus; die Morgendämmerung naht.",
+   "Erholung und Lernen nach dem Fall."
+  ],
+  [
+   "Geistige Neugier und Wachsamkeit.",
+   "Klatsch oder vorschnelles Urteilen."
+  ],
+  [
+   "Schnelles, direktes Handeln, um Ideen zu verteidigen.",
+   "Unbesonnenheit und harte Worte."
+  ],
+  [
+   "Ehrlichkeit, Unabhängigkeit und Klarheit.",
+   "Kälte oder Bitterkeit."
+  ],
+  [
+   "Geistige Autorität und gerechte Entscheidungen.",
+   "Starrheit oder Machtmissbrauch durch Worte."
+  ]
+ ],
+ "MINOR_MEANINGS.wands": [
+  [
+   "Ein Funke Inspiration: Beginne etwas Neues mit Begeisterung.",
+   "Ideen ohne Tat oder blockierte Energie; warte auf den richtigen Moment."
+  ],
+  [
+   "Vorausplanen und wählen, wo du wachsen willst.",
+   "Angst, die Komfortzone zu verlassen, oder vage Pläne."
+  ],
+  [
+   "Weiter Blick und Wachstum: Deine Mühe beginnt sich auszuzahlen.",
+   "Verzögerungen oder zu hohe Erwartungen; passe den Plan an."
+  ],
+  [
+   "Feier, Zuhause und gemeinsame Erfolge.",
+   "Unruhe zu Hause oder eine verschobene Feier."
+  ],
+  [
+   "Wettbewerb und aufeinanderprallende Ideen, die dich wachsen lassen.",
+   "Vermiedene Konflikte oder sinnloser Streit."
+  ],
+  [
+   "Sieg und öffentliche Anerkennung.",
+   "Verletzter Stolz oder fehlende Anerkennung."
+  ],
+  [
+   "Standhaft deine Position halten.",
+   "Müde vom Kämpfen oder überfordert."
+  ],
+  [
+   "Schnelle Bewegung, Neuigkeiten und Fortschritt.",
+   "Hast, Verzögerungen oder verwirrende Botschaften."
+  ],
+  [
+   "Durchhaltevermögen: Du bist nah am Ziel.",
+   "Erschöpfung oder übertriebenes Misstrauen."
+  ],
+  [
+   "Zu viele Verantwortungen auf deinen Schultern.",
+   "Lernen zu delegieren und Last abzugeben."
+  ],
+  [
+   "Neugier, neue Ideen und jugendliche Begeisterung.",
+   "Fehlender Fokus oder Neuigkeiten, die sich nicht erfüllen."
+  ],
+  [
+   "Mutiges Handeln, Abenteuer und Leidenschaft.",
+   "Impulsivität und Hast stehen im Weg."
+  ],
+  [
+   "Selbstvertrauen, Charisma und Wärme.",
+   "Unsicherheit oder versteckte Eifersucht."
+  ],
+  [
+   "Visionäre, unternehmerische Führung.",
+   "Autoritarismus oder unrealistische Erwartungen."
+  ]
+ ],
+ "MODALITIES_TEXT.cardinal": {
+  "name": "Kardinal",
+  "text": "Du neigst dazu, Dinge anzustoßen, zu führen und in Bewegung zu bringen."
+ },
+ "MODALITIES_TEXT.fixed": {
+  "name": "Fix",
+  "text": "Du neigst dazu, Dinge zu halten, zu vertiefen und zu Ende zu bringen."
+ },
+ "MODALITIES_TEXT.mutable": {
+  "name": "Veränderlich",
+  "text": "Du neigst dazu, dich anzupassen, dich zu bewegen und verschiedene Welten zu verbinden."
+ },
+ "MOON_PHASES": [
+  {
+   "name": "Neumond",
+   "tip": "Eine gute Zeit für Absichten und stille Anfänge."
+  },
+  {
+   "name": "Zunehmende Sichel",
+   "tip": "Mach die ersten Schritte dessen, was du geplant hast."
+  },
+  {
+   "name": "Erstes Viertel",
+   "tip": "Korrigiere den Kurs und begegne Hindernissen entschlossen."
+  },
+  {
+   "name": "Zunehmender Dreiviertelmond",
+   "tip": "Feile an den Details: Die Ernte ist nah."
+  },
+  {
+   "name": "Vollmond",
+   "tip": "Die Gefühle sind intensiv; feiere und achte darauf, was sich gezeigt hat."
+  },
+  {
+   "name": "Abnehmender Dreiviertelmond",
+   "tip": "Teile, was du gelernt hast, und sei dankbar."
+  },
+  {
+   "name": "Letztes Viertel",
+   "tip": "Zeit zum Loslassen, Aufräumen und Neuordnen."
+  },
+  {
+   "name": "Balsamischer Mond",
+   "tip": "Ruh dich aus und bereite den Boden für den nächsten Zyklus."
+  }
+ ],
+ "MOON_PHASE_DEEP": [
+  {
+   "text": "Der Mond steht zwischen Erde und Sonne, unsichtbar am Himmel. Es ist der Nullpunkt des Zyklus: Energie nach innen gerichtet, ideal, um still zu werden, zu fühlen und festzulegen, was du in den nächsten vier Wochen wachsen lassen willst.",
+   "ritual": "Schreib drei Absichten in der Gegenwartsform auf, als wären sie schon wahr."
+  },
+  {
+   "text": "Der erste Lichtfaden erscheint. Die Absicht beginnt, Gestalt anzunehmen, ist aber noch zart: Sie braucht Schutz, Beständigkeit und kleine tägliche Schritte.",
+   "ritual": "Wähle eine 10-Minuten-Handlung, mit der du heute beginnst."
+  },
+  {
+   "text": "Der halbe Mond ist beleuchtet: die erste Prüfung des Zyklus. Hindernisse tauchen auf, die Entscheidungen und Kurskorrekturen verlangen. Die Spannung hier ist Antrieb, kein Grund aufzugeben.",
+   "ritual": "Schreib ein Hindernis und eine Entscheidung auf, die den Weg freimacht."
+  },
+  {
+   "text": "Das Licht wächst fast bis zum Höhepunkt. Eine Phase, um zu verfeinern, Details zu korrigieren und dem Prozess zu vertrauen. Die Ernte ist nah; Eile kann stören.",
+   "ritual": "Überprüfe ein Projekt und verbessere ein Detail, das niemand sieht."
+  },
+  {
+   "text": "Der Mond steht der Sonne gegenüber, voll beleuchtet. Gefühle werden intensiv, und Verborgenes kommt ans Licht. Es ist der Höhepunkt des Zyklus: Zeit zu feiern, Ergebnisse zu sehen und zu erkennen, was sich ändern muss.",
+   "ritual": "Sei dankbar für einen Erfolg und achte darauf, was dich aus dem Gleichgewicht gebracht hat."
+  },
+  {
+   "text": "Das Licht beginnt abzunehmen. Eine Phase, um Gelerntes zu teilen, zu lehren, weiterzugeben und denen zu danken, die dir auf dem Weg geholfen haben.",
+   "ritual": "Erzähl jemandem etwas, das du in diesem Monat gelernt hast."
+  },
+  {
+   "text": "Der halbe Mond ist beleuchtet, jetzt abnehmend. Ein Moment der Selbstprüfung: Gewohnheiten überdenken, Überflüssiges streichen und Prioritäten neu ordnen, bevor der nächste Zyklus beginnt.",
+   "ritual": "Wähle eine Gewohnheit, einen Gegenstand oder eine Verpflichtung, die du loslässt."
+  },
+  {
+   "text": "Der letzte Lichtfaden vor dem Neumond. Eine Phase der Ruhe, der Hingabe und der Heilung. Körper und Geist bitten um eine Pause, damit der nächste Anfang frisch beginnt.",
+   "ritual": "Geh früher schlafen und räum zu Hause etwas Kleines auf."
+  }
+ ],
+ "NOTIFICATION_LINES": [
+  "Der Himmel hat heute eine Botschaft nur für dich.",
+  "Deine Tageskarte liegt verdeckt und wartet auf dich.",
+  "Heute spricht eine Zahl zu deiner Geschichte.",
+  "Der Mond hat seine Stimmung gewechselt. Und du?",
+  "In deinem Tag liegt eine neue Energie. Schau vorbei.",
+  "Dein Engel des Tages ist da.",
+  "Eine Frage für heute: Was wirst du loslassen?"
+ ],
+ "NUMBERS.1": {
+  "title": "Der Pionier",
+  "keywords": [
+   "Initiative",
+   "Mut",
+   "Unabhängigkeit"
+  ],
+  "summary": "Du bist geboren, um Wege zu öffnen und den ersten Schritt zu machen.",
+  "text": "Die 1 ist die Energie des Anfangs. Menschen mit einer starken 1 vertrauen meist ihren eigenen Ideen, entscheiden schnell und führen gern. Du strahlst, wenn du Freiraum und ein klares Ziel vor Augen hast.",
+  "deep": "Die Lektion der 1 ist, zu führen, ohne dich zu isolieren. Deine Kraft wächst, wenn du inspirierst statt durchzusetzen und Hilfe annimmst, ohne das Gefühl, deine Unabhängigkeit zu verlieren. Anfangen ist deine Gabe; geduldig abschließen ist deine Übung.",
+  "gifts": "Initiative, Mut, Originalität und Entschlusskraft.",
+  "challenges": "Ungeduld, Sturheit und Mühe, um Hilfe zu bitten.",
+  "love": "In der Liebe bist du oft intensiv und direkt. Du brauchst jemanden, der deine Unabhängigkeit bewundert und dich auch einlädt, langsamer zu werden.",
+  "work": "Du blühst auf in Führung, Unternehmertum oder Projekten, die du von Grund auf aufbauen kannst."
+ },
+ "NUMBERS.11": {
+  "title": "Der Visionär",
+  "keywords": [
+   "Intuition",
+   "Inspiration",
+   "Feingefühl"
+  ],
+  "summary": "Meisterzahl: Du spürst das Unsichtbare und inspirierst andere.",
+  "text": "Die 11 ist eine Meisterzahl, eine gesteigerte Form der 2. Du hast meist eine starke Intuition, hohe Ideale und ein Feingefühl, das Dinge vor anderen wahrnimmt. Oft bist du eine Brücke zwischen dem Praktischen und dem Inspirierenden.",
+  "deep": "Die Intensität der 11 bittet dich, auf dein Nervensystem zu achten: beruhigende Routinen helfen, so viel Wahrnehmung zu lenken. Du wirst nicht immer in der Meisterschwingung leben, und das ist in Ordnung. An gewöhnlichen Tagen ist die Energie der 2 (Partnerschaft und Geduld) dein Boden.",
+  "gifts": "Intuition, inspirierendes Charisma, Idealismus und künstlerisches Feingefühl.",
+  "challenges": "Angst, Nervosität und Druck, den eigenen Idealen gerecht zu werden.",
+  "love": "In der Liebe suchst du eine fast spirituelle Verbindung. Du brauchst jemanden Beständigen, der dein Feingefühl annimmt.",
+  "work": "Du blühst auf in Kunst, Beratung, Lehre, Spiritualität, Innovation und Rollen, die Menschen inspirieren."
+ },
+ "NUMBERS.2": {
+  "title": "Der Diplomat",
+  "keywords": [
+   "Partnerschaft",
+   "Feingefühl",
+   "Zusammenarbeit"
+  ],
+  "summary": "Deine Stärke liegt darin, Menschen zu verbinden und das Unausgesprochene zu spüren.",
+  "text": "Die 2 ist die Energie der Partnerschaft. Du liest die Stimmung im Raum, hörst genau zu und findest den Ausgleich zwischen verschiedenen Seiten. Zu zweit arbeitest du besser als allein.",
+  "deep": "Die Herausforderung der 2 ist, dich nicht in anderen zu verlieren. Deine Freundlichkeit ist stark, wenn sie mit klaren Grenzen einhergeht. Zu lernen, auszusprechen, was du fühlst, auch wenn es unbequem ist, verwandelt Feingefühl in Weisheit.",
+  "gifts": "Empathie, Taktgefühl, Geduld und Talent zur Vermittlung.",
+  "challenges": "Unsicherheit, Bedürfnis nach Bestätigung und Angst vor Konflikten.",
+  "love": "In der Liebe bist du hingebungsvoll und achtest auf Details. Du blühst auf mit jemandem, der Sanftheit schätzt und deine Fürsorge erwidert.",
+  "work": "Du glänzt im Team, in der Vermittlung, im Kundenservice, in der Therapie, in gemeinschaftlicher Kunst und in beratenden Rollen."
+ },
+ "NUMBERS.22": {
+  "title": "Der Meisterbaumeister",
+  "keywords": [
+   "Vision",
+   "Verwirklichung",
+   "Vermächtnis"
+  ],
+  "summary": "Meisterzahl: Du kannst etwas bauen, das Generationen überdauert.",
+  "text": "Die 22 ist eine Meisterzahl, eine verstärkte 4. Sie verbindet die Vision des Träumers mit der Disziplin des Baumeisters. Du denkst meist groß und hast eine echte Fähigkeit, ehrgeizige Projekte umzusetzen.",
+  "deep": "Das Gewicht der 22 ist die Erwartung: So viel Potenzial kann inneren Druck erzeugen. Teile große Träume in machbare Schritte und feiere jeden davon. An gewöhnlichen Tagen trägt die Energie der 4 (Methode und Geduld) dein Vermächtnis.",
+  "gifts": "Praktische Vision, Führung, Organisationstalent im großen Maßstab.",
+  "challenges": "Innerer Druck, Starrheit und Angst, das eigene Potenzial nicht zu erfüllen.",
+  "love": "In der Liebe suchst du einen Partner für Leben und Projekte, mit festen Werten und Blick in die Zukunft.",
+  "work": "Du blühst auf in großen Vorhaben, Architektur, Politik, Institutionen und Projekten mit gemeinschaftlicher Wirkung."
+ },
+ "NUMBERS.3": {
+  "title": "Der Kommunikator",
+  "keywords": [
+   "Ausdruck",
+   "Freude",
+   "Kreativität"
+  ],
+  "summary": "Du bist gekommen, um dich auszudrücken, zu erschaffen und Leichtigkeit zu verbreiten.",
+  "text": "Die 3 ist die Energie des Ausdrucks. Worte, Kunst, Humor und soziale Kontakte fließen dir leicht zu. Du inspirierst andere, wenn du dir erlaubst, spontan zu sein und deine Ideen zu teilen.",
+  "deep": "Der Schatten der 3 ist, Energie auf zu viele Fronten zu verteilen. Wenn du wenige Projekte wählst und sie zu Ende bringst, gewinnt dein Talent an Tiefe. Deine Freude ist Medizin, für andere und für dich.",
+  "gifts": "Kommunikation, Kreativität, Optimismus und Charisma.",
+  "challenges": "Zerstreutheit, Oberflächlichkeit und Empfindlichkeit gegenüber Kritik.",
+  "love": "In der Liebe suchst du Leichtigkeit, Gespräche und Spaß. Du brauchst jemanden, der mit dir lacht und deine Ausdruckskraft bewundert.",
+  "work": "Du bist gut in Kommunikation, Kunst, Lehre, Verkauf, Marketing, Events und allem, wo man gestaltet und spricht."
+ },
+ "NUMBERS.33": {
+  "title": "Der Meisterlehrer",
+  "keywords": [
+   "Mitgefühl",
+   "emotionale Heilung",
+   "Dienst"
+  ],
+  "summary": "Meisterzahl: Deine Liebe hat die Kraft, Menschen zu verwandeln.",
+  "text": "Die 33 ist die seltenste Meisterzahl, eine gesteigerte 6. Sie steht für Fürsorge im großen Maßstab: lehren, aufnehmen und andere durch das eigene Beispiel aufrichten. Du spürst oft den Schmerz der Welt und willst etwas dagegen tun.",
+  "deep": "Die Herausforderung der 33 ist, Liebe nicht mit Opfer zu verwechseln. Du inspirierst am meisten, wenn du für dich mit derselben Zärtlichkeit sorgst, die du anderen schenkst. An gewöhnlichen Tagen ist die Energie der 6 (Zuhause, Schönheit und Verantwortung) deine Basis.",
+  "gifts": "Tiefes Mitgefühl, Begabung zum Lehren, Kreativität und Großzügigkeit.",
+  "challenges": "Selbstaufopferung, Schuldgefühle und Mühe, Grenzen zu setzen.",
+  "love": "In der Liebe bist du hingebungsvoll und fürsorglich. Du brauchst Gegenseitigkeit, damit du nicht ausbrennst.",
+  "work": "Du blühst auf in Lehre, Therapie, Kunst, Sozialarbeit und jeder Mission gemeinschaftlicher Fürsorge."
+ },
+ "NUMBERS.4": {
+  "title": "Der Baumeister",
+  "keywords": [
+   "Struktur",
+   "Disziplin",
+   "Vertrauen"
+  ],
+  "summary": "Du verwandelst Träume in feste Dinge, Stein für Stein.",
+  "text": "Die 4 ist die Energie des Aufbauens. Du bist meist organisiert, loyal und beharrlich, und die Menschen vertrauen dir, weil du dein Wort hältst. Dein Tempo ist gleichmäßig, und das bringt dich weit.",
+  "deep": "Die Lektion der 4 ist, fest zu sein, ohne starr zu werden. Das Leben verändert sich, und die stärkste Struktur ist die, die sich anpassen kann. Raum für Ruhe und Unerwartetes macht deine Arbeit noch beständiger.",
+  "gifts": "Organisation, Verantwortung, Fokus und Loyalität.",
+  "challenges": "Starrheit, Kontrollbedürfnis und Widerstand gegen Veränderung.",
+  "love": "In der Liebe bist du beständig und beschützend. Du schätzt Verbindlichkeit und zeigst Zuneigung durch konkrete Taten.",
+  "work": "Du blühst auf in Management, Technik, Finanzen, Prozessen, Bauwesen und jedem Bereich, der Methode verlangt."
+ },
+ "NUMBERS.5": {
+  "title": "Der Abenteurer",
+  "keywords": [
+   "Freiheit",
+   "Wandel",
+   "Neugier"
+  ],
+  "summary": "Du brauchst Bewegung: Das Leben ist deine große Reise.",
+  "text": "Die 5 ist die Energie der Freiheit. Neugier, Anpassungsfähigkeit und Erlebnishunger leiten meist deine Entscheidungen. Du lernst durch das Leben selbst und bringst Neues zu allen um dich herum.",
+  "deep": "Die Herausforderung der 5 ist, Freiheit in Richtung zu verwandeln. Wandel um seiner selbst willen ermüdet; Wandel mit Ziel befreit. Wenn du Verpflichtungen wählst, die dich weiten statt einengen, findest du eine tiefere Freiheit.",
+  "gifts": "Vielseitigkeit, Mut, Kommunikation und Ausstrahlung.",
+  "challenges": "Unruhe, Maßlosigkeit und Mühe mit Routine.",
+  "love": "In der Liebe brauchst du Raum und Neues. Du blühst auf mit einem Abenteuerpartner, nicht mit einem Wächter.",
+  "work": "Du blühst auf in Reisen, Verkauf, Kommunikation, Technologie, Events und abwechslungsreichen, dynamischen Aufgaben."
+ },
+ "NUMBERS.6": {
+  "title": "Der Hüter",
+  "keywords": [
+   "Liebe",
+   "Verantwortung",
+   "Harmonie"
+  ],
+  "summary": "Dein Herz nährt, schützt und verschönert alles um dich herum.",
+  "text": "Die 6 ist die Energie der Fürsorge. Familie, Freundschaften und Gemeinschaft stehen meist im Mittelpunkt deines Lebens. Du hast einen feinen Sinn für Schönheit und ein natürliches Talent, einladende Räume und ein Zuhause zu schaffen.",
+  "deep": "Die Lektion der 6 ist, für andere zu sorgen, ohne dich selbst auszulöschen. Du musst nicht die Welt tragen, um Liebe zu verdienen. Wenn du dich selbst zu den Menschen zählst, die du beschützt, wird deine Fürsorge leichter und großzügiger.",
+  "gifts": "Zuneigung, Gerechtigkeitssinn, Schönheit und Hingabe.",
+  "challenges": "Perfektionismus, Kontrolle aus Liebe und Überlastung.",
+  "love": "In der Liebe bist du romantisch und treu. Du suchst eine stabile, schöne Beziehung mit gemeinsamen Plänen.",
+  "work": "Du blühst auf in Gesundheit, Bildung, Design, Innenarchitektur, Ernährung, Beratung und sozialen Anliegen."
+ },
+ "NUMBERS.7": {
+  "title": "Der Weise",
+  "keywords": [
+   "Innenschau",
+   "Analyse",
+   "Spiritualität"
+  ],
+  "summary": "Du suchst die Wahrheit hinter dem Schein.",
+  "text": "Die 7 ist die Energie der inneren Suche. Du beobachtest meist, bevor du handelst, studierst gründlich und vertraust deiner Intuition. Du brauchst Stille und Zeit für dich, um aufzutanken und der Welt einen Sinn zu geben.",
+  "deep": "Die Herausforderung der 7 ist, zu vertrauen, ohne alles verstehen zu müssen. Dein Verstand ist scharf, doch Weisheit kommt auch aus dem Herzen und aus geteilter Erfahrung. Wenn du dich öffnest, wird deine Tiefe zum Licht für andere.",
+  "gifts": "Intelligenz, Intuition, Tiefe und kritisches Denken.",
+  "challenges": "Rückzug, Misstrauen und übermäßige Selbstkritik.",
+  "love": "In der Liebe bist du wählerisch und tief. Du brauchst jemanden, der deinen Freiraum respektiert und bedeutungsvolle Gespräche mag.",
+  "work": "Du blühst auf in Forschung, Wissenschaft, Technologie, Philosophie, Therapie, Schreiben und Fachgebieten."
+ },
+ "NUMBERS.8": {
+  "title": "Der Macher",
+  "keywords": [
+   "Macht",
+   "Wohlstand",
+   "Ehrgeiz"
+  ],
+  "summary": "Du hast das Talent, große Ziele zu verwirklichen.",
+  "text": "Die 8 ist die Energie der Verwirklichung. Strategischer Blick, Geschäftssinn und die Fähigkeit, große Verantwortung zu tragen, liegen dir. Du weißt, wie man Einsatz in Ergebnisse verwandelt.",
+  "deep": "Die Lektion der 8 ist, Macht mit Ethik und Gleichgewicht zu nutzen. Materieller Erfolg ist ein Werkzeug, nicht das Maß deines Wertes. Wenn deine Arbeit auch anderen dient, fließt der Wohlstand und bleibt.",
+  "gifts": "Führung, Effizienz, Weitblick und Widerstandskraft.",
+  "challenges": "Autoritäres Verhalten, Überarbeitung und zu viel Fokus aufs Materielle.",
+  "love": "In der Liebe bist du beschützend und großzügig. Du bewunderst starke Partner und darfst lernen, Verletzlichkeit zu zeigen.",
+  "work": "Du blühst auf in Wirtschaft, Finanzen, Recht, Management, Unternehmertum und Positionen mit großer Verantwortung."
+ },
+ "NUMBERS.9": {
+  "title": "Der Humanist",
+  "keywords": [
+   "Mitgefühl",
+   "Großzügigkeit",
+   "Weisheit"
+  ],
+  "summary": "Dein Herz ist groß genug, um die Welt zu umarmen.",
+  "text": "Die 9 ist die Energie der Vollendung. Du hast meist einen weiten Blick, tiefe Empathie und den Wunsch, zu etwas Größerem beizutragen. Menschen kommen oft zu dir, um Rat und Trost zu finden.",
+  "deep": "Die Lektion der 9 ist, Zyklen abzuschließen und loszulassen, was seinen Zweck erfüllt hat. Deine Großzügigkeit ist riesig; denk daran, dass Geben auch Empfangen einschließt. Indem du der Vergangenheit vergibst, schaffst du Raum für Neues.",
+  "gifts": "Mitgefühl, Idealismus, Kreativität und ein universeller Blick.",
+  "challenges": "Mühe mit dem Loslassen, übermäßige Aufopferung und Melancholie.",
+  "love": "In der Liebe bist du romantisch und großzügig. Du brauchst jemanden, der deine Werte und Ideale teilt.",
+  "work": "Du blühst auf in sozialen Anliegen, Kunst, Bildung, Gesundheit, Spiritualität und sinnstiftender Arbeit."
+ },
+ "PERSONAL_DAY.1": {
+  "title": "Ein Tag der Anfänge",
+  "text": "Der persönliche Tag 1 eröffnet einen kleinen Zyklus. Die Energie begünstigt Initiative, schnelle Entscheidungen und das Vorangehen in deinen eigenen Dingen. Was du heute in Bewegung setzt, gewinnt in den nächsten Tagen meist an Schwung.",
+  "favors": "Projekte beginnen, dich vorstellen, entscheiden, etwas Neues ausprobieren.",
+  "avoid": "Auf die Zustimmung aller warten oder den ersten Schritt aufschieben."
+ },
+ "PERSONAL_DAY.2": {
+  "title": "Ein Tag der Partnerschaft",
+  "text": "Der persönliche Tag 2 verlangt Feingefühl. Antworten kommen durch Zuhören, Zusammenarbeit und Details. Es ist ein empfänglicherer Tag: Die Kraft liegt im Annehmen, Verhandeln und im Warten auf den richtigen Moment.",
+  "favors": "Ehrliche Gespräche, Vereinbarungen, Arbeit zu zweit, für jemanden sorgen.",
+  "avoid": "Ergebnisse erzwingen, direkte Konfrontation und übereilte Entscheidungen."
+ },
+ "PERSONAL_DAY.3": {
+  "title": "Ein Tag des Ausdrucks",
+  "text": "Der persönliche Tag 3 ist leicht, kreativ und gesellig. Deine Stimme findet Raum: schreiben, sprechen, posten, Menschen treffen. Freude wirkt als Strategie und öffnet Türen, die Ernst nicht öffnet.",
+  "favors": "Gestalten, kommunizieren, Freunde treffen, eine Idee teilen.",
+  "avoid": "Energie auf zu viele Fronten verteilen oder sprechen, ohne nachzudenken."
+ },
+ "PERSONAL_DAY.4": {
+  "title": "Ein Tag des Aufbaus",
+  "text": "Der persönliche Tag 4 verlangt Fokus und Methode. Ein Tag, um Ordnung zu schaffen: den Kalender ordnen, Liegengebliebenes erledigen und konkrete Schritte gehen. Kleine Aufgaben, heute gut gemacht, werden morgen zu einer soliden Basis.",
+  "favors": "Planen, ordnen, für Körper, Finanzen und praktische Aufgaben sorgen.",
+  "avoid": "Abkürzungen, riskantes Improvisieren und Starrheit gegenüber anderen."
+ },
+ "PERSONAL_DAY.5": {
+  "title": "Ein Tag der Bewegung",
+  "text": "Der persönliche Tag 5 bringt Wandel, Neugier und Unvorhergesehenes. Die Routine bittet um eine Pause: Etwas Neues will herein. Flexibilität ist deine beste Ressource, und eine Überraschung kann zur Chance werden.",
+  "favors": "Ausprobieren, reisen, die Umgebung wechseln, Menschen und Ideen kennenlernen.",
+  "avoid": "Übermaß, Impulsivität und Versprechen, die du nicht halten kannst."
+ },
+ "PERSONAL_DAY.6": {
+  "title": "Ein Tag der Zuneigung",
+  "text": "Der persönliche Tag 6 dreht sich um Liebe, Zuhause und Verantwortung für die Menschen, die dir wichtig sind. Ein Tag, um zu sorgen und dich umsorgen zu lassen, Räume zu harmonisieren und Herzensdinge zu klären.",
+  "favors": "Familie, Beziehungen, Schönheit, Zuhause, Gesten der Fürsorge.",
+  "avoid": "Andere kontrollieren wollen oder die Last aller tragen."
+ },
+ "PERSONAL_DAY.7": {
+  "title": "Ein Tag der Innenschau",
+  "text": "Der persönliche Tag 7 lädt zur Stille ein. Der Geist wird tiefer und die Intuition klarer. Ein sehr guter Tag, um zu lernen, zu meditieren und etwas von innen heraus zu verstehen, nicht für Auftritte oder Hektik.",
+  "favors": "Lernen, Meditation, Therapie, Natur, Zeit für dich allein.",
+  "avoid": "Einen vollen Terminkalender, Streit und Entscheidungen nach der Logik anderer."
+ },
+ "PERSONAL_DAY.8": {
+  "title": "Ein Tag der Verwirklichung",
+  "text": "Der persönliche Tag 8 bringt Kraft für konkrete Ergebnisse. Geld, Karriere und wichtige Entscheidungen stehen im Mittelpunkt. Ein Tag, um mit Autorität aufzutreten und zu ernten, was du mit Mühe gesät hast.",
+  "favors": "Verhandeln, einfordern, investieren, führen, gewichtige Entscheidungen treffen.",
+  "avoid": "Überheblichkeit, Impulskäufe und alles nur am Ergebnis messen."
+ },
+ "PERSONAL_DAY.9": {
+  "title": "Ein Tag des Abschlusses",
+  "text": "Der persönliche Tag 9 schließt den kleinen Zyklus. Zeit, abzuschließen, zu vergeben, zu geben und Platz zu schaffen. Was seine Aufgabe erfüllt hat, darf mit Dankbarkeit gehen, damit am nächsten Tag 1 Neues kommt.",
+  "favors": "Aufgaben beenden, loslassen, jemandem helfen, danken.",
+  "avoid": "Große Projekte beginnen oder an dem festhalten, was vorbei ist."
+ },
+ "PERSONAL_YEAR.1": {
+  "title": "Ein Jahr der Neuanfänge",
+  "text": "Ein neuer 9-Jahres-Zyklus beginnt. Zeit, Samen zu säen, Initiative zu ergreifen und die Richtung der kommenden Jahre zu wählen. Was du jetzt beginnst, gewinnt meist an Kraft."
+ },
+ "PERSONAL_YEAR.2": {
+  "title": "Ein Jahr der Partnerschaft",
+  "text": "Ein langsameres Jahr der Geduld und Zusammenarbeit. Die Samen des letzten Jahres wachsen im Stillen. Beziehungen, Vereinbarungen und Zuhören stehen im Mittelpunkt."
+ },
+ "PERSONAL_YEAR.3": {
+  "title": "Ein Jahr des Ausdrucks",
+  "text": "Ein Jahr, um dich zu zeigen, zu gestalten und Spaß zu haben. Kommunikation, Geselligkeit und Kreativität sind stark. Pass nur auf, dich nicht zu verzetteln."
+ },
+ "PERSONAL_YEAR.4": {
+  "title": "Ein Jahr des Aufbaus",
+  "text": "Ein Jahr der Arbeit, der Ordnung und solider Grundlagen. Die Mühe von heute wird zur Struktur für morgen. Routine und Disziplin sind Verbündete."
+ },
+ "PERSONAL_YEAR.5": {
+  "title": "Ein Jahr des Wandels",
+  "text": "Ein Jahr der Bewegung, des Neuen und der Freiheit. Reisen, Veränderungen und unerwartete Chancen können auftauchen. Das Schlüsselwort ist Flexibilität."
+ },
+ "PERSONAL_YEAR.6": {
+  "title": "Ein Jahr des Herzens",
+  "text": "Ein Jahr im Zeichen von Liebe, Familie und emotionaler Verantwortung. Zuhause, Beziehungen und Fürsorge haben Vorrang. Eine gute Zeit, um Harmonie zu schaffen."
+ },
+ "PERSONAL_YEAR.7": {
+  "title": "Ein Jahr der Innenschau",
+  "text": "Ein Jahr, um nach innen zu schauen, zu lernen und nachzudenken. Weniger äußere Aktion, mehr Verständnis. Stille und Selbsterkenntnis bringen Antworten."
+ },
+ "PERSONAL_YEAR.8": {
+  "title": "Ein Jahr der Ernte",
+  "text": "Ein Jahr der Ergebnisse, der Anerkennung und wichtiger Entscheidungen. Arbeit und Finanzen stehen im Mittelpunkt. Nutze deine Kraft mit Ausgewogenheit."
+ },
+ "PERSONAL_YEAR.9": {
+  "title": "Ein Jahr des Abschlusses",
+  "text": "Der 9-Jahres-Zyklus vollendet sich. Zeit, abzuschließen, zu vergeben und loszulassen, was nicht mehr dient, und Platz für den Neubeginn im nächsten Jahr zu schaffen."
+ },
+ "PLANETS_TEXT.asc": {
+  "name": "Aszendent",
+  "function": "wie du auftrittst und auf den ersten Blick wirkst"
+ },
+ "PLANETS_TEXT.jupiter": {
+  "name": "Jupiter",
+  "function": "wo du wächst, Glück hast und Sinn findest"
+ },
+ "PLANETS_TEXT.mars": {
+  "name": "Mars",
+  "function": "deine Energie, dein Verlangen und deine Art zu handeln und zu erobern"
+ },
+ "PLANETS_TEXT.mc": {
+  "name": "Medium Coeli",
+  "function": "deine Berufung, Karriere und öffentliches Bild"
+ },
+ "PLANETS_TEXT.mercury": {
+  "name": "Merkur",
+  "function": "wie du denkst, lernst und kommunizierst"
+ },
+ "PLANETS_TEXT.moon": {
+  "name": "Mond",
+  "function": "deine Gefühle, Bedürfnisse und was dir Sicherheit gibt"
+ },
+ "PLANETS_TEXT.neptune": {
+  "name": "Neptun",
+  "function": "deine Träume, Inspiration und spirituelle Feinfühligkeit"
+ },
+ "PLANETS_TEXT.node": {
+  "name": "Mondknoten",
+  "function": "die Wachstumsrichtung deiner Seele in diesem Leben"
+ },
+ "PLANETS_TEXT.pluto": {
+  "name": "Pluto",
+  "function": "wo du dich tief verwandelst und Kraft findest"
+ },
+ "PLANETS_TEXT.saturn": {
+  "name": "Saturn",
+  "function": "deine Lektionen, Pflichten und was mit der Zeit reift"
+ },
+ "PLANETS_TEXT.sun": {
+  "name": "Sonne",
+  "function": "dein Wesen, deine Lebenskraft und was dich strahlen lässt"
+ },
+ "PLANETS_TEXT.uranus": {
+  "name": "Uranus",
+  "function": "wo du Neues wagst, dich befreist und überraschst"
+ },
+ "PLANETS_TEXT.venus": {
+  "name": "Venus",
+  "function": "wie du liebst, was du schätzt und was du schön findest"
+ },
+ "RANKS": [
+  "Ass",
+  "Zwei",
+  "Drei",
+  "Vier",
+  "Fünf",
+  "Sechs",
+  "Sieben",
+  "Acht",
+  "Neun",
+  "Zehn",
+  "Bube",
+  "Ritter",
+  "Königin",
+  "König"
+ ],
+ "RELATION_TEXT.clash": "Gegensätzliche Tiere: Anziehung und Reibung; das Gespräch verwandelt Spannung in Wachstum.",
+ "RELATION_TEXT.neutral": "Neutrale Verbindung: Es hängt davon ab, wie ihr miteinander umgehen wollt.",
+ "RELATION_TEXT.same": "Gleiches Tier: Ihr erkennt euch wieder, und manchmal konkurriert ihr.",
+ "RELATION_TEXT.secretFriend": "Heimliche Freunde: eine der harmonischsten Verbindungen im chinesischen Tierkreis.",
+ "RELATION_TEXT.trine": "Gleiches Trigon: ähnliche Werte und Rhythmen erleichtern die Partnerschaft.",
+ "RUNES_TEXT.algiz.name": "Algiz",
+ "RUNES_TEXT.algiz.reversed": "Bleib wachsam und schütze deine Energie.",
+ "RUNES_TEXT.algiz.upright": "Schutz und wache Intuition.",
+ "RUNES_TEXT.ansuz.name": "Ansuz",
+ "RUNES_TEXT.ansuz.reversed": "Missverständnisse; hör genau zu.",
+ "RUNES_TEXT.ansuz.upright": "Botschaften, Weisheit und gute Kommunikation.",
+ "RUNES_TEXT.berkano.name": "Berkano",
+ "RUNES_TEXT.berkano.reversed": "Langsames Wachstum; hab Geduld.",
+ "RUNES_TEXT.berkano.upright": "Geburt von etwas Neuem, Fürsorge und Wachstum.",
+ "RUNES_TEXT.dagaz.name": "Dagaz",
+ "RUNES_TEXT.dagaz.reversed": "",
+ "RUNES_TEXT.dagaz.upright": "Erwachen, Durchbruch und neues Licht.",
+ "RUNES_TEXT.ehwaz.name": "Ehwaz",
+ "RUNES_TEXT.ehwaz.reversed": "Misstrauen; gleiche die Erwartungen ab.",
+ "RUNES_TEXT.ehwaz.upright": "Fortschritt, Partnerschaft und Vertrauen.",
+ "RUNES_TEXT.eihwaz.name": "Eihwaz",
+ "RUNES_TEXT.eihwaz.reversed": "",
+ "RUNES_TEXT.eihwaz.upright": "Ausdauer, Verwandlung und Beständigkeit.",
+ "RUNES_TEXT.fehu.name": "Fehu",
+ "RUNES_TEXT.fehu.reversed": "Vorsicht vor Verlusten und materiellem Anhaften.",
+ "RUNES_TEXT.fehu.upright": "Wohlstand und fließende Ressourcen.",
+ "RUNES_TEXT.gebo.name": "Gebo",
+ "RUNES_TEXT.gebo.reversed": "",
+ "RUNES_TEXT.gebo.upright": "Partnerschaft, Austausch und Großzügigkeit.",
+ "RUNES_TEXT.hagalaz.name": "Hagalaz",
+ "RUNES_TEXT.hagalaz.reversed": "",
+ "RUNES_TEXT.hagalaz.upright": "Unerwarteter Wandel, der den Weg freiräumt.",
+ "RUNES_TEXT.ingwaz.name": "Ingwaz",
+ "RUNES_TEXT.ingwaz.reversed": "",
+ "RUNES_TEXT.ingwaz.upright": "Reifung, Vollendung und Neubeginn.",
+ "RUNES_TEXT.isa.name": "Isa",
+ "RUNES_TEXT.isa.reversed": "",
+ "RUNES_TEXT.isa.upright": "Pause, Stillstand und strategisches Warten.",
+ "RUNES_TEXT.jera.name": "Jera",
+ "RUNES_TEXT.jera.reversed": "",
+ "RUNES_TEXT.jera.upright": "Ernte zur rechten Zeit; Zyklen vollenden sich.",
+ "RUNES_TEXT.kenaz.name": "Kenaz",
+ "RUNES_TEXT.kenaz.reversed": "Fehlende Inspiration; gönn deinem Geist Ruhe.",
+ "RUNES_TEXT.kenaz.upright": "Klarheit, Kreativität und Erleuchtung.",
+ "RUNES_TEXT.laguz.name": "Laguz",
+ "RUNES_TEXT.laguz.reversed": "Gefühlschaos; kehr zu deiner Mitte zurück.",
+ "RUNES_TEXT.laguz.upright": "Intuition, Fluss und Gefühle.",
+ "RUNES_TEXT.mannaz.name": "Mannaz",
+ "RUNES_TEXT.mannaz.reversed": "Isolation; verbinde dich wieder mit Menschen.",
+ "RUNES_TEXT.mannaz.upright": "Selbsterkenntnis und menschliche Verbindung.",
+ "RUNES_TEXT.nauthiz.name": "Nauthiz",
+ "RUNES_TEXT.nauthiz.reversed": "",
+ "RUNES_TEXT.nauthiz.upright": "Not und Geduld; Ausdauer macht stark.",
+ "RUNES_TEXT.othala.name": "Othala",
+ "RUNES_TEXT.othala.reversed": "Festhalten an der Vergangenheit; ehre sie und geh weiter.",
+ "RUNES_TEXT.othala.upright": "Erbe, Zuhause und Wurzeln.",
+ "RUNES_TEXT.perthro.name": "Perthro",
+ "RUNES_TEXT.perthro.reversed": "Geheimnisse, die belasten; vertrau dich jemandem an.",
+ "RUNES_TEXT.perthro.upright": "Geheimnis, Schicksal und Überraschungen.",
+ "RUNES_TEXT.raidho.name": "Raidho",
+ "RUNES_TEXT.raidho.reversed": "Verzögerungen; überprüfe die Route.",
+ "RUNES_TEXT.raidho.upright": "Reise, richtiger Rhythmus und Bewegung.",
+ "RUNES_TEXT.sowilo.name": "Sowilo",
+ "RUNES_TEXT.sowilo.reversed": "",
+ "RUNES_TEXT.sowilo.upright": "Erfolg, Lebenskraft und Sieg.",
+ "RUNES_TEXT.thurisaz.name": "Thurisaz",
+ "RUNES_TEXT.thurisaz.reversed": "Impulsivität; denk nach, bevor du reagierst.",
+ "RUNES_TEXT.thurisaz.upright": "Schutz und Kraft, um Hindernisse zu überwinden.",
+ "RUNES_TEXT.tiwaz.name": "Tiwaz",
+ "RUNES_TEXT.tiwaz.reversed": "Unsicherheit; bekräftige deine Werte.",
+ "RUNES_TEXT.tiwaz.upright": "Gerechtigkeit, Mut und Ehre.",
+ "RUNES_TEXT.uruz.name": "Uruz",
+ "RUNES_TEXT.uruz.reversed": "Wenig Energie; hol dir deine Kraft zurück.",
+ "RUNES_TEXT.uruz.upright": "Kraft, Lebensenergie und Mut.",
+ "RUNES_TEXT.wunjo.name": "Wunjo",
+ "RUNES_TEXT.wunjo.reversed": "Vorübergehende Entmutigung; such, was dir Freude macht.",
+ "RUNES_TEXT.wunjo.upright": "Freude, Harmonie und Erfüllung.",
+ "SEPTENIOS": [
+  {
+   "title": "Der Körper",
+   "text": "Formung des Körpers und Vertrauen in die Welt."
+  },
+  {
+   "title": "Die Gefühle",
+   "text": "Fantasie, Zuneigung und die Entdeckung der Schönheit."
+  },
+  {
+   "title": "Der Verstand",
+   "text": "Jugend: Identität, Ideale und Fragen."
+  },
+  {
+   "title": "Die Entscheidungen",
+   "text": "Wege, Lieben und Berufe ausprobieren."
+  },
+  {
+   "title": "Der Aufbau",
+   "text": "Sich auf Entscheidungen festlegen und Verantwortung übernehmen."
+  },
+  {
+   "title": "Das Bewusstsein",
+   "text": "Eine Sinnkrise: Werte und Lebensziel überprüfen."
+  },
+  {
+   "title": "Die Echtheit",
+   "text": "Das Wesentliche leben, mit mehr Wahrhaftigkeit."
+  },
+  {
+   "title": "Die Weisheit",
+   "text": "Ernten, teilen und begleiten."
+  },
+  {
+   "title": "Das Vermächtnis",
+   "text": "Erfahrung weitergeben und pflegen, was bleibt."
+  },
+  {
+   "title": "Die Gelassenheit",
+   "text": "Betrachtung und innere Freiheit."
+  },
+  {
+   "title": "Das Wesen",
+   "text": "Dankbarkeit und Verbindung mit dem Ewigen."
+  },
+  {
+   "title": "Die Fülle",
+   "text": "Ein ganzes Leben zusammenführen."
+  },
+  {
+   "title": "Das Licht",
+   "text": "Gegenwart, Erinnerung und Segen."
+  }
+ ],
+ "SIGNS_TEXT.aquarius": {
+  "name": "Wassermann",
+  "keywords": [
+   "Originalität",
+   "Freiheit",
+   "Gemeinschaft"
+  ],
+  "summary": "Die erneuernde Luft: originell, frei und menschenfreundlich.",
+  "text": "Der Wassermann ist das Zeichen der Zukunft, der Freundschaft und der Ideen, die das Kollektiv verändern. Er schätzt Echtheit.",
+  "sun": "Dein Wesen ist originell. Du strahlst, wenn du anders denkst, dich für Anliegen einsetzt und Menschen über Ideale verbindest.",
+  "moon": "Du verarbeitest Gefühle mit etwas Abstand und brauchst Freiheit. Freundschaft ist deine Form von Nähe.",
+  "asc": "Du strahlst Echtheit aus. Man sieht dich als anders, freundlich und ein wenig unberechenbar."
+ },
+ "SIGNS_TEXT.aries": {
+  "name": "Widder",
+  "keywords": [
+   "Mut",
+   "Initiative",
+   "Antrieb"
+  ],
+  "summary": "Das Feuer, das startet: direkt, mutig und Vorreiter.",
+  "text": "Der Widder eröffnet den Tierkreis mit Startenergie. Er ist das Zeichen der Tat, des Mutes und der geradlinigen Echtheit.",
+  "sun": "Dein Wesen ist das eines Pioniers: Du strahlst, wenn du vorangehst, schnell entscheidest und Herausforderungen direkt angehst.",
+  "moon": "Deine Gefühle sind schnell und intensiv. Du fühlst dich wohl, wenn du handeln kannst, und brauchst Raum, um ungefiltert Dampf abzulassen.",
+  "asc": "Du hast einen starken Auftritt: Man sieht dich als direkt, energisch und voller Initiative."
+ },
+ "SIGNS_TEXT.cancer": {
+  "name": "Krebs",
+  "keywords": [
+   "Fürsorge",
+   "Erinnerung",
+   "Feingefühl"
+  ],
+  "summary": "Das umarmende Wasser: feinfühlig, beschützend und liebevoll.",
+  "text": "Der Krebs ist das Zeichen von Zuhause, Familie und emotionalen Wurzeln. Er fühlt tief und sorgt mit Hingabe.",
+  "sun": "Dein Wesen ist fürsorglich. Du strahlst, wenn du sichere Bindungen schaffst und für die sorgst, die du liebst.",
+  "moon": "Der Mond ist hier zu Hause: tiefe Gefühle, starkes emotionales Gedächtnis und ein großes Bedürfnis nach Zugehörigkeit.",
+  "asc": "Du strahlst Freundlichkeit und Fürsorge aus. Man fühlt sich bei dir wohl, auch wenn du dich anfangs schützt."
+ },
+ "SIGNS_TEXT.capricorn": {
+  "name": "Steinbock",
+  "keywords": [
+   "Ehrgeiz",
+   "Verantwortung",
+   "Reife"
+  ],
+  "summary": "Die aufsteigende Erde: diszipliniert, ehrgeizig und ernsthaft.",
+  "text": "Der Steinbock ist das Zeichen der langfristigen Ziele und der Reife. Er erklimmt den Berg Schritt für Schritt.",
+  "sun": "Dein Wesen ist das eines Machers. Du strahlst, wenn du Verantwortung übernimmst und mit der Zeit etwas Solides aufbaust.",
+  "moon": "Du schützt dich durch Selbstbeherrschung. Du fühlst dich sicher mit Struktur und zeigst Liebe, indem du verlässlich bist.",
+  "asc": "Du strahlst Ernsthaftigkeit und Kompetenz aus. Man sieht dich als reif, diskret und entschlossen."
+ },
+ "SIGNS_TEXT.gemini": {
+  "name": "Zwillinge",
+  "keywords": [
+   "Neugier",
+   "Kommunikation",
+   "Vielseitigkeit"
+  ],
+  "summary": "Luft in Bewegung: neugierig, gesprächig und wandelbar.",
+  "text": "Die Zwillinge sind das Zeichen der Ideen, Gespräche und Verbindungen. Sie lernen schnell und leben umgeben von Anregungen.",
+  "sun": "Dein Wesen ist neugierig und kommunikativ. Du strahlst, wenn du Ideen austauschst, lernst und Menschen verbindest.",
+  "moon": "Du verarbeitest Gefühle, indem du redest und nachdenkst. Du brauchst Gespräche, Neues und Leichtigkeit, um dich wohlzufühlen.",
+  "asc": "Du wirkst jugendlich, aufgeweckt und freundlich. Man sieht dich als schnell und leicht ansprechbar."
+ },
+ "SIGNS_TEXT.leo": {
+  "name": "Löwe",
+  "keywords": [
+   "Ausstrahlung",
+   "Großzügigkeit",
+   "Kreativität"
+  ],
+  "summary": "Das leuchtende Feuer: warm, kreativ und großzügig.",
+  "text": "Der Löwe ist das Zeichen des Ausdrucks aus dem Herzen. Er liebt es zu erschaffen, zu führen und Wärme zu verbreiten.",
+  "sun": "Die Sonne ist hier zu Hause: Dein Wesen ist strahlend, kreativ und großzügig. Du bist geboren, um dich auszudrücken.",
+  "moon": "Du fühlst dich wohl, wenn du anerkannt und geliebt wirst. Du brauchst warme Zuneigung und Raum zum Spielen.",
+  "asc": "Du hast eine starke Präsenz. Man sieht dich als selbstbewusst, charismatisch und herzlich."
+ },
+ "SIGNS_TEXT.libra": {
+  "name": "Waage",
+  "keywords": [
+   "Harmonie",
+   "Schönheit",
+   "Beziehungen"
+  ],
+  "summary": "Die ausgleichende Luft: diplomatisch, elegant und gerecht.",
+  "text": "Die Waage ist das Zeichen der Beziehungen, der Ästhetik und der Gerechtigkeit. Sie sucht Gleichgewicht und harmonische Partnerschaften.",
+  "sun": "Dein Wesen ist beziehungsorientiert. Du strahlst, wenn du Brücken baust, Räume harmonisierst und Fairness suchst.",
+  "moon": "Du fühlst dich wohl in Harmonie und guter Gesellschaft. Konflikte zehren an dir; Schönheit stärkt dich.",
+  "asc": "Du strahlst Charme und Freundlichkeit aus. Man sieht dich als angenehm, gesellig und stilvoll."
+ },
+ "SIGNS_TEXT.pisces": {
+  "name": "Fische",
+  "keywords": [
+   "Mitgefühl",
+   "Fantasie",
+   "Spiritualität"
+  ],
+  "summary": "Wasser ohne Ufer: feinfühlig, intuitiv und verträumt.",
+  "text": "Die Fische schließen den Tierkreis mit Empathie und Fantasie. Sie spüren das Ganze und verbinden sich mit dem Unsichtbaren.",
+  "sun": "Dein Wesen ist mitfühlend und kreativ. Du strahlst in der Kunst, in der Fürsorge und in allem, was Feingefühl verlangt.",
+  "moon": "Du nimmst die Gefühle um dich herum auf. Du brauchst Rückzugsmomente und Grenzen, um dich nicht zu verlieren.",
+  "asc": "Du strahlst Sanftheit und Geheimnis aus. Man sieht dich als zart, verträumt und einladend."
+ },
+ "SIGNS_TEXT.sagittarius": {
+  "name": "Schütze",
+  "keywords": [
+   "Freiheit",
+   "Sinn",
+   "Optimismus"
+  ],
+  "summary": "Das erkundende Feuer: optimistisch, frei und philosophisch.",
+  "text": "Der Schütze ist das Zeichen der Sinnsuche, der Reisen und der Weite. Er glaubt an die Zukunft und dürstet nach Horizonten.",
+  "sun": "Dein Wesen ist das eines Entdeckers. Du strahlst, wenn du lernst, reist, lehrst und deine Weltsicht teilst.",
+  "moon": "Du fühlst dich wohl mit Freiheit und Abenteuer. Schwere Routinen ersticken dich; neue Horizonte beleben dich.",
+  "asc": "Du strahlst Begeisterung und Offenheit aus. Man sieht dich als fröhlich, offen und witzig."
+ },
+ "SIGNS_TEXT.scorpio": {
+  "name": "Skorpion",
+  "keywords": [
+   "Intensität",
+   "Verwandlung",
+   "Tiefe"
+  ],
+  "summary": "Das tiefe Wasser: intensiv, anziehend und verwandelnd.",
+  "text": "Der Skorpion ist das Zeichen der Intensität und Verwandlung. Er lehnt Oberflächlichkeit ab und geht allem auf den Grund.",
+  "sun": "Dein Wesen ist intensiv und forschend. Du strahlst, wenn du in die Tiefe gehst und schwierige Situationen verwandelst.",
+  "moon": "Deine Gefühle sind tief und treu. Du brauchst volles Vertrauen, um dich hinzugeben.",
+  "asc": "Du hast eine geheimnisvolle Anziehung. Man sieht dich als zurückhaltend, intensiv und aufmerksam."
+ },
+ "SIGNS_TEXT.taurus": {
+  "name": "Stier",
+  "keywords": [
+   "Stabilität",
+   "Genuss",
+   "Beständigkeit"
+  ],
+  "summary": "Die fruchtbare Erde: ruhig, sinnlich und ausdauernd.",
+  "text": "Der Stier ist das Zeichen der Sicherheit und der einfachen Freuden. Er schätzt, was solide, schön und dauerhaft ist.",
+  "sun": "Dein Wesen sucht Stabilität und Schönheit. Du baust langsam, aber was du baust, hält.",
+  "moon": "Du beruhigst dich mit Komfort, Routine, gutem Essen und körperlicher Nähe. Du brauchst Sicherheit, um dich zu öffnen.",
+  "asc": "Du strahlst Ruhe und Vertrauen aus. Man sieht dich als beständig, elegant und still präsent."
+ },
+ "SIGNS_TEXT.virgo": {
+  "name": "Jungfrau",
+  "keywords": [
+   "Analyse",
+   "Dienst",
+   "Verfeinerung"
+  ],
+  "summary": "Die verfeinernde Erde: aufmerksam, nützlich und praktisch.",
+  "text": "Die Jungfrau ist das Zeichen der Details, der praktischen Fürsorge und der Verbesserung. Sie ist gern nützlich und macht Dinge gut.",
+  "sun": "Dein Wesen will verbessern. Du strahlst, wenn du Probleme löst, ordnest und ganz konkret hilfst.",
+  "moon": "Du beruhigst dich mit Ordnung und Routine. Du zeigst Liebe, indem du dich um die Details im Leben deiner Liebsten kümmerst.",
+  "asc": "Du strahlst Diskretion und Kompetenz aus. Man sieht dich als aufmerksam, höflich und verlässlich."
+ },
+ "SIGN_STYLE.aquarius": "originell, unabhängig und innovativ",
+ "SIGN_STYLE.aries": "direkt, mutig und impulsiv",
+ "SIGN_STYLE.cancer": "feinfühlig, fürsorglich und mit emotionalem Gedächtnis",
+ "SIGN_STYLE.capricorn": "ernsthaft, ehrgeizig und verantwortungsvoll",
+ "SIGN_STYLE.gemini": "neugierig, leicht und voller Ideen",
+ "SIGN_STYLE.leo": "strahlend, großzügig und mit Stil",
+ "SIGN_STYLE.libra": "auf der Suche nach Harmonie, Schönheit und Partnerschaft",
+ "SIGN_STYLE.pisces": "mit Empathie, Fantasie und Intuition",
+ "SIGN_STYLE.sagittarius": "optimistisch, frei und auf Sinnsuche",
+ "SIGN_STYLE.scorpio": "intensiv, tief und strategisch",
+ "SIGN_STYLE.taurus": "ruhig, beständig und mit sinnlichem Genuss",
+ "SIGN_STYLE.virgo": "detailgenau, methodisch und praktisch",
+ "SUIT_NAMES": {
+  "wands": "Stäbe",
+  "cups": "Kelche",
+  "swords": "Schwerter",
+  "pentacles": "Münzen"
+ },
+ "SUIT_THEME": {
+  "wands": "Tatkraft und Leidenschaft",
+  "cups": "Gefühle und Zuneigung",
+  "swords": "Verstand und Entscheidungen",
+  "pentacles": "Körper, Arbeit und Geld"
+ },
+ "SYNASTRY_PAIRS": {
+  "sun-moon": "Sonne und Mond begegnen sich: Einer versteht ganz natürlich die Bedürfnisse des anderen.",
+  "venus-mars": "Venus und Mars: Anziehung, Chemie und gegenseitiges Begehren.",
+  "moon-moon": "Monde im Einklang: emotionale Geborgenheit und ein Gefühl von Zuhause.",
+  "mercury-mercury": "Gedanken im Einklang: leichte Gespräche und gute gemeinsame Ideen.",
+  "venus-venus": "Ähnlicher Geschmack und ähnliche Werte machen das Zusammenleben angenehm.",
+  "sun-sun": "Wesen, die sich erkennen und gegenseitig stärken.",
+  "saturn": "Saturn bringt Verbindlichkeit und Ernst, manchmal auch Druck.",
+  "jupiter": "Jupiter bringt Großzügigkeit, Wachstum und Optimismus in die Beziehung.",
+  "mars-mars": "Energien, die sich gegenseitig anfeuern: dynamisch, manchmal konkurrierend.",
+  "node": "Eine Verbindung, die sich sinnvoll und schicksalhaft anfühlt.",
+  "default": "Eine Verbindung, die {a} und {b} aktiviert."
+ },
+ "TRAITS_TEXT.ambition": {
+  "label": "Ehrgeiz",
+  "gift": "Du hast Weitblick und Kraft, um große Ziele zu erreichen.",
+  "shadow": "Erfolg ist ein Werkzeug, nicht das Maß deines Wertes."
+ },
+ "TRAITS_TEXT.care": {
+  "label": "Fürsorge",
+  "gift": "Du nimmst Menschen auf, schützt sie und gibst ihnen ein Zuhause.",
+  "shadow": "Setz dich selbst auf die Liste derer, die Fürsorge verdienen."
+ },
+ "TRAITS_TEXT.communication": {
+  "label": "Kommunikation",
+  "gift": "Worte und Ideen sind deine großen Werkzeuge.",
+  "shadow": "Fokus: Wähle wenige Ideen und bring sie zu Ende."
+ },
+ "TRAITS_TEXT.compassion": {
+  "label": "Mitgefühl",
+  "gift": "Dein Herz ist großzügig und sieht andere mit Liebe.",
+  "shadow": "Geben schließt auch Empfangen ein; achte deine Grenzen."
+ },
+ "TRAITS_TEXT.creativity": {
+  "label": "Kreativität",
+  "gift": "Du erschaffst, erfindest und machst aus Ideen etwas Neues.",
+  "shadow": "Bring zu Ende, was du beginnst, damit dein Talent Gestalt annimmt."
+ },
+ "TRAITS_TEXT.freedom": {
+  "label": "Freiheit",
+  "gift": "Du brauchst Raum und bringst Erneuerung, wohin du gehst.",
+  "shadow": "Freiheit mit Richtung: Wähle Verpflichtungen, die dich weiten."
+ },
+ "TRAITS_TEXT.harmony": {
+  "label": "Harmonie",
+  "gift": "Du bringst Menschen zusammen und findest den Ausgleich.",
+  "shadow": "Echter Frieden heißt auch, zu sagen, was du fühlst."
+ },
+ "TRAITS_TEXT.introspection": {
+  "label": "Innenschau",
+  "gift": "Du siehst in die Tiefe und findest Antworten in der Stille.",
+  "shadow": "Teile, was du entdeckst; zieh dich nicht zu sehr zurück."
+ },
+ "TRAITS_TEXT.intuition": {
+  "label": "Intuition",
+  "gift": "Du weißt, bevor du es weißt: Dein Gespür ist scharf.",
+  "shadow": "Prüfe die Fakten, bevor du entscheidest."
+ },
+ "TRAITS_TEXT.leadership": {
+  "label": "Führung",
+  "gift": "Du übernimmst gern die Führung und bringst Bewegung in Gang.",
+  "shadow": "Achte auf Ungeduld und den Wunsch, alles zu kontrollieren."
+ },
+ "TRAITS_TEXT.sensitivity": {
+  "label": "Feingefühl",
+  "gift": "Du nimmst Nuancen wahr und spürst, was andere fühlen.",
+  "shadow": "Schütze deine Energie: Nicht alles, was du fühlst, gehört dir."
+ },
+ "TRAITS_TEXT.stability": {
+  "label": "Stabilität",
+  "gift": "Du baust solide Grundlagen und vermittelst Vertrauen.",
+  "shadow": "Flexibilität ist auch Stärke; mach Platz für Neues."
+ },
+ "TRANSIT_THEMES": {
+  "jupiter": "Wachstum, Chancen und Optimismus",
+  "saturn": "Reifung, Verantwortung und Struktur",
+  "uranus": "unerwartete Veränderungen und Befreiung",
+  "neptune": "Inspiration, Feingefühl und Träume",
+  "pluto": "tiefe Verwandlung und Wiedergeburt",
+  "saturnReturn": "Saturn-Rückkehr: ein Übergangsritus in die Reife. Zeit, Entscheidungen zu überdenken und wahrhaftiger aufzubauen.",
+  "jupiterSun": "Jupiter auf deiner Sonne: eine Phase von Wachstum, Zuversicht und guten Chancen.",
+  "mercuryRetro": "Merkur rückläufig: überprüfen, nachlesen, neu verbinden. Vermeide übereilte Entscheidungen und prüfe Verträge und Nachrichten genau.",
+  "venusRetro": "Venus rückläufig: Gefühle und Werte werden neu bewertet. Alte Lieben und Vorlieben können wieder auftauchen.",
+  "marsRetro": "Mars rückläufig: Energie nach innen gerichtet. Gut, um Strategien zu überdenken, bevor du handelst.",
+  "solarEclipse": "Sonnenfinsternis: ein Tor zu Neuanfängen.",
+  "lunarEclipse": "Mondfinsternis: Höhepunkt und emotionale Offenbarungen.",
+  "sensitive": "Sie berührt einen empfindlichen Punkt deines Horoskops ({point})."
+ }
+}

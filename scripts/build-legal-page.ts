@@ -1,3 +1,4 @@
+/// <reference types="node" />
 /**
  * Gera public/privacy.html (política de privacidade e termos, nos 6 idiomas) a partir de src/content/legal.ts.
  * O site do GitHub Pages publica esse arquivo; o link vai na Play Store.

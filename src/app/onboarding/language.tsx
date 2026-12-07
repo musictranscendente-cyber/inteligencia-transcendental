@@ -26,6 +26,7 @@ export default function LanguageStep() {
           <OptionRow
             key={lang.code}
             label={lang.label}
+            description={lang.english}
             selected={i18n.language === lang.code}
             onPress={() => i18n.changeLanguage(lang.code)}
           />

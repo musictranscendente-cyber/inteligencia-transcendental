@@ -154,7 +154,8 @@ Tutto pronto da condividere nelle Stories con un tocco. I tuoi dati di nascita r
    - Data, hora e local de nascimento **não** saem do celular.
    - Dados criptografados em trânsito: **Sim** (HTTPS). Pessoa pode pedir exclusão: **Sim** (pelo e-mail de contato).
 10. **Ficha da loja:** use os textos acima (adicione traduções em Português, Inglês, Espanhol, Francês, Alemão e
-    Italiano), o ícone 512 × 512 (`public/icons/icon-512.png`), um gráfico de recursos 1024 × 500 e as capturas.
+    Italiano), o ícone 512 × 512 (`public/icons/icon-512.png`), o gráfico de recursos e as 6 capturas de cada idioma,
+    prontos em `docs/store-assets/<idioma>/` (`feature-graphic.jpg` e `1.jpg` a `6.jpg`).
 11. **Assinaturas:** Play Console → Monetizar → Produtos → Assinaturas: crie o plano mensal e o anual (com teste
     grátis de 3 dias na oferta do anual) e ligue-os no RevenueCat (entitlement `premium`).
 

@@ -1,0 +1,4 @@
+{
+  "ios": { "CFBundleDisplayName": "Human Map" },
+  "android": { "app_name": "Human Map" }
+}

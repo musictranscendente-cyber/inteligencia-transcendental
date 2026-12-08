@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Transcendental Intelligence",
+    "name": "Human Map",
     "tagline": "Every way to know yourself, in one place."
   },
   "common": {
@@ -41,7 +41,7 @@
   ],
   "onboarding": {
     "welcome": {
-      "title": "Transcendental Intelligence",
+      "title": "Human Map",
       "subtitle": "Numerology, tarot, astrology and more — woven into one reading about you.",
       "start": "Begin"
     },

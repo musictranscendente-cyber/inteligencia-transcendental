@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Intelligence Transcendantale",
+    "name": "Carte Humaine",
     "tagline": "Toutes les façons de se connaître, en un seul endroit."
   },
   "common": {
@@ -41,7 +41,7 @@
   ],
   "onboarding": {
     "welcome": {
-      "title": "Intelligence Transcendantale",
+      "title": "Carte Humaine",
       "subtitle": "Numérologie, tarot, astrologie et plus encore, réunis dans une seule lecture sur toi.",
       "start": "Commencer"
     },

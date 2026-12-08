@@ -1,4 +1,4 @@
-# Inteligência Transcendental
+# Mapa Humano
 
 App de autoconhecimento (numerologia, arcanos e tarô, astrologia, Desenho Humano, astrologia chinesa e Ba Zi,
 anjo cabalístico, oráculos, chakras e cristais) com a **Síntese Transcendental** feita por IA.

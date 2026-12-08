@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Transzendentale Intelligenz",
+    "name": "Menschliche Landkarte",
     "tagline": "Alle Wege, dich selbst zu kennen, an einem Ort."
   },
   "common": {
@@ -41,7 +41,7 @@
   ],
   "onboarding": {
     "welcome": {
-      "title": "Transzendentale Intelligenz",
+      "title": "Menschliche Landkarte",
       "subtitle": "Numerologie, Tarot, Astrologie und mehr, vereint in einer einzigen Deutung über dich.",
       "start": "Los geht’s"
     },

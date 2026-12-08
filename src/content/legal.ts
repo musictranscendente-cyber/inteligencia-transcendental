@@ -41,21 +41,21 @@ export const LEGAL = localized<Record<LegalDoc, L<Section[]>>>('LEGAL', {
   },
   terms: {
     pt: [
-      { title: 'Finalidade', text: 'O Inteligência Transcendental oferece conteúdo de autoconhecimento e entretenimento baseado em numerologia, tarô, astrologia e outras tradições simbólicas. As leituras não são previsões garantidas e não substituem orientação médica, psicológica, jurídica ou financeira.' },
+      { title: 'Finalidade', text: 'O Mapa Humano oferece conteúdo de autoconhecimento e entretenimento baseado em numerologia, tarô, astrologia e outras tradições simbólicas. As leituras não são previsões garantidas e não substituem orientação médica, psicológica, jurídica ou financeira.' },
       { title: 'Uso do app', text: 'Você pode usar o app para fins pessoais. Não é permitido copiar, revender ou redistribuir os textos e imagens do app, exceto pelos cards de compartilhamento feitos para isso.' },
       { title: 'Assinatura', text: 'Alguns recursos exigem assinatura. O valor, o período e o teste grátis (quando houver) aparecem antes da compra. A assinatura renova automaticamente até ser cancelada nas configurações da loja (Google Play ou App Store), pelo menos 24 horas antes do fim do período. Reembolsos seguem as regras da loja.' },
       { title: 'Conteúdo com IA', text: 'Alguns textos são escritos por inteligência artificial a partir dos seus resultados. Eles podem conter imprecisões e devem ser lidos como reflexão, não como verdade absoluta.' },
       { title: 'Mudanças', text: 'Podemos atualizar o app e estes termos. Mudanças importantes serão avisadas no próprio app.' },
     ],
     en: [
-      { title: 'Purpose', text: 'Transcendental Intelligence offers self-knowledge and entertainment content based on numerology, tarot, astrology and other symbolic traditions. Readings are not guaranteed predictions and do not replace medical, psychological, legal or financial advice.' },
+      { title: 'Purpose', text: 'Human Map offers self-knowledge and entertainment content based on numerology, tarot, astrology and other symbolic traditions. Readings are not guaranteed predictions and do not replace medical, psychological, legal or financial advice.' },
       { title: 'Using the app', text: 'You may use the app for personal purposes. Copying, reselling or redistributing the app’s texts and images is not allowed, except for the share cards made for that purpose.' },
       { title: 'Subscription', text: 'Some features require a subscription. The price, period and free trial (when available) are shown before purchase. The subscription renews automatically until cancelled in the store settings (Google Play or App Store) at least 24 hours before the end of the period. Refunds follow the store’s rules.' },
       { title: 'AI content', text: 'Some texts are written by artificial intelligence from your results. They may contain inaccuracies and should be read as reflection, not absolute truth.' },
       { title: 'Changes', text: 'We may update the app and these terms. Important changes will be announced in the app.' },
     ],
     es: [
-      { title: 'Finalidad', text: 'Inteligencia Trascendental ofrece contenido de autoconocimiento y entretenimiento basado en numerología, tarot, astrología y otras tradiciones simbólicas. Las lecturas no son predicciones garantizadas y no sustituyen la orientación médica, psicológica, legal o financiera.' },
+      { title: 'Finalidad', text: 'Mapa Humano ofrece contenido de autoconocimiento y entretenimiento basado en numerología, tarot, astrología y otras tradiciones simbólicas. Las lecturas no son predicciones garantizadas y no sustituyen la orientación médica, psicológica, legal o financiera.' },
       { title: 'Uso de la app', text: 'Puedes usar la app con fines personales. No está permitido copiar, revender ni redistribuir los textos e imágenes de la app, salvo las tarjetas para compartir hechas para eso.' },
       { title: 'Suscripción', text: 'Algunas funciones requieren suscripción. El precio, el período y la prueba gratis (cuando exista) se muestran antes de la compra. La suscripción se renueva automáticamente hasta que la canceles en la configuración de la tienda (Google Play o App Store), al menos 24 horas antes del final del período. Los reembolsos siguen las reglas de la tienda.' },
       { title: 'Contenido con IA', text: 'Algunos textos los escribe la inteligencia artificial a partir de tus resultados. Pueden contener imprecisiones y deben leerse como reflexión, no como verdad absoluta.' },

@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Inteligência Transcendental",
+    "name": "Mapa Humano",
     "tagline": "Todas as formas de se conhecer, num só lugar."
   },
   "common": {
@@ -41,7 +41,7 @@
   ],
   "onboarding": {
     "welcome": {
-      "title": "Inteligência Transcendental",
+      "title": "Mapa Humano",
       "subtitle": "Numerologia, tarô, astrologia e muito mais — cruzados numa só leitura sobre você.",
       "start": "Começar"
     },

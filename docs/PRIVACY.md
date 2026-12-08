@@ -1,4 +1,4 @@
-# Política de Privacidade — Inteligência Transcendental
+# Política de Privacidade — Mapa Humano
 
 _Última atualização: outubro de 2026_
 

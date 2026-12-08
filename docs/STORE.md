@@ -2,7 +2,7 @@
 
 ## Português (Brasil)
 
-**Nome (até 30):** Inteligência Transcendental
+**Nome (até 30):** Mapa Humano
 
 **Descrição curta (até 80):** Numerologia, tarô, astrologia e mais, cruzados numa só leitura sobre você.
 
@@ -10,7 +10,7 @@
 
 Todas as formas de se conhecer, num só lugar — explicadas de um jeito bonito e fácil de entender.
 
-Com um único cadastro (nome, data, hora e cidade de nascimento), o Inteligência Transcendental monta o seu Mapa Transcendental:
+Com um único cadastro (nome, data, hora e cidade de nascimento), o Mapa Humano monta o seu Mapa Transcendental:
 
 ✦ Numerologia completa: destino, expressão, motivação, missão, lições e dívidas cármicas, pináculos e ciclo de 9 anos
 ✦ Arcano pessoal e arcano do ano, com a jornada do Louco
@@ -35,7 +35,7 @@ Seus dados de nascimento ficam só no seu celular. Conteúdo para autoconhecimen
 
 ## English
 
-**Name:** Transcendental Intelligence
+**Name:** Human Map
 
 **Short description:** Numerology, tarot, astrology and more, woven into one reading about you.
 
@@ -43,7 +43,7 @@ Seus dados de nascimento ficam só no seu celular. Conteúdo para autoconhecimen
 
 Every way to know yourself, in one place — beautifully explained and easy to understand.
 
-With a single sign-up (name, birth date, time and city), Transcendental Intelligence builds your Transcendental Map:
+With a single sign-up (name, birth date, time and city), Human Map builds your Transcendental Map:
 
 ✦ Complete numerology: destiny, expression, soul urge, mission, karmic lessons and debts, pinnacles and the 9-year cycle
 ✦ Personal arcana and arcana of the year, with the Fool’s journey
@@ -64,7 +64,7 @@ Everything ready to share to your Stories in one tap. Your birth details stay on
 
 ## Español
 
-**Nombre:** Inteligencia Trascendental
+**Nombre:** Mapa Humano
 
 **Descripción corta:** Numerología, tarot, astrología y más, entrelazados en una sola lectura sobre ti.
 
@@ -72,7 +72,7 @@ Everything ready to share to your Stories in one tap. Your birth details stay on
 
 Todas las formas de conocerte, en un solo lugar — explicadas de forma bella y fácil de entender.
 
-Con un único registro (nombre, fecha, hora y ciudad de nacimiento), Inteligencia Trascendental arma tu Mapa Trascendental: numerología completa, arcano personal y del año, carta natal interactiva, Diseño Humano, astrología china y Ba Zi, ángel cabalístico, chakras y cristales, astrocartografía y la Síntesis Trascendental, donde las técnicas coinciden sobre ti.
+Con un único registro (nombre, fecha, hora y ciudad de nacimiento), Mapa Humano arma tu Mapa Trascendental: numerología completa, arcano personal y del año, carta natal interactiva, Diseño Humano, astrología china y Ba Zi, ángel cabalístico, chakras y cristales, astrocartografía y la Síntesis Trascendental, donde las técnicas coinciden sobre ti.
 
 Cada día, la pestaña Hoy trae la energía del día, la carta del día, el ángel del día, la Luna de hoy y tus números personales. En el Oráculo: tarot, baraja gitana, I Ching, runas y "Pregunta al Oráculo" con IA. En Relaciones, tu compatibilidad con quienes amas; en Ciclos, tu calendario, los grandes tránsitos del año y tu retrospectiva.
 
@@ -80,7 +80,7 @@ Todo listo para compartir en Stories con un toque. Tus datos de nacimiento se qu
 
 ## Français
 
-**Nom (30 max.) :** Intelligence Transcendantale
+**Nom (30 max.) :** Carte Humaine
 
 **Description courte (80 max.) :** Numérologie, tarot, astrologie et plus, réunis en une seule lecture sur toi.
 
@@ -88,7 +88,7 @@ Todo listo para compartir en Stories con un toque. Tus datos de nacimiento se qu
 
 Toutes les façons de se connaître, en un seul endroit — expliquées avec beauté et simplicité.
 
-Avec une seule inscription (nom, date, heure et ville de naissance), Intelligence Transcendantale construit ta Carte Transcendantale : numérologie complète, arcane personnel et de l’année, thème natal interactif, Design Humain, astrologie chinoise et Ba Zi, ange kabbalistique, chakras et cristaux, astrocartographie et la Synthèse Transcendantale, là où les techniques s’accordent sur toi.
+Avec une seule inscription (nom, date, heure et ville de naissance), Carte Humaine construit ta Carte Transcendantale : numérologie complète, arcane personnel et de l’année, thème natal interactif, Design Humain, astrologie chinoise et Ba Zi, ange kabbalistique, chakras et cristaux, astrocartographie et la Synthèse Transcendantale, là où les techniques s’accordent sur toi.
 
 Chaque jour, l’onglet Aujourd’hui t’apporte l’énergie du jour, la carte du jour, l’ange du jour, la Lune du jour et tes nombres personnels, avec une explication complète pour chacun. Dans l’Oracle : tarot, Lenormand, Yi King, runes et « Demande à l’Oracle » avec IA. Dans Relations, ta compatibilité avec ceux que tu aimes ; dans Cycles, ton calendrier, les grands transits de l’année et ton bilan.
 
@@ -96,7 +96,7 @@ Tout est prêt à partager en Stories d’un seul geste. Tes données de naissan
 
 ## Deutsch
 
-**Name (max. 30):** Transzendentale Intelligenz
+**Name (max. 30):** Menschliche Landkarte
 
 **Kurzbeschreibung (max. 80):** Numerologie, Tarot, Astrologie und mehr, vereint in einer Deutung über dich.
 
@@ -104,7 +104,7 @@ Tout est prêt à partager en Stories d’un seul geste. Tes données de naissan
 
 Alle Wege, dich selbst zu kennen, an einem Ort — schön erklärt und leicht verständlich.
 
-Mit einer einzigen Anmeldung (Name, Geburtsdatum, -zeit und -ort) erstellt Transzendentale Intelligenz deine Transzendentale Karte: vollständige Numerologie, persönliches Arkanum und Jahresarkanum, interaktives Geburtshoroskop, Human Design, chinesische Astrologie und Ba Zi, kabbalistischer Engel, Chakren und Kristalle, Astrokartografie und die Transzendentale Synthese, die zeigt, worin die Techniken über dich übereinstimmen.
+Mit einer einzigen Anmeldung (Name, Geburtsdatum, -zeit und -ort) erstellt Menschliche Landkarte deine Transzendentale Karte: vollständige Numerologie, persönliches Arkanum und Jahresarkanum, interaktives Geburtshoroskop, Human Design, chinesische Astrologie und Ba Zi, kabbalistischer Engel, Chakren und Kristalle, Astrokartografie und die Transzendentale Synthese, die zeigt, worin die Techniken über dich übereinstimmen.
 
 Jeden Tag bringt dir der Tab Heute die Energie des Tages, die Tageskarte, den Engel des Tages, den heutigen Mond und deine persönlichen Zahlen, jeweils mit ausführlicher Erklärung. Im Orakel: Tarot, Lenormand, I Ging, Runen und „Frag das Orakel“ mit KI. Unter Beziehungen deine Kompatibilität mit den Menschen, die du liebst; unter Zyklen dein Kalender, die großen Transite des Jahres und dein Jahresrückblick.
 
@@ -112,7 +112,7 @@ Alles mit einem Tipp für deine Stories bereit. Deine Geburtsdaten bleiben auf d
 
 ## Italiano
 
-**Nome (max 30):** Intelligenza Trascendentale
+**Nome (max 30):** Mappa Umana
 
 **Descrizione breve (max 80):** Numerologia, tarocchi, astrologia e altro, in un’unica lettura su di te.
 
@@ -120,7 +120,7 @@ Alles mit einem Tipp für deine Stories bereit. Deine Geburtsdaten bleiben auf d
 
 Tutti i modi per conoscerti, in un solo posto — spiegati in modo bello e semplice.
 
-Con un’unica registrazione (nome, data, ora e città di nascita), Intelligenza Trascendentale costruisce la tua Mappa Trascendentale: numerologia completa, arcano personale e dell’anno, tema natale interattivo, Design Umano, astrologia cinese e Ba Zi, angelo cabalistico, chakra e cristalli, astrocartografia e la Sintesi Trascendentale, dove le tecniche concordano su di te.
+Con un’unica registrazione (nome, data, ora e città di nascita), Mappa Umana costruisce la tua Mappa Trascendentale: numerologia completa, arcano personale e dell’anno, tema natale interattivo, Design Umano, astrologia cinese e Ba Zi, angelo cabalistico, chakra e cristalli, astrocartografia e la Sintesi Trascendentale, dove le tecniche concordano su di te.
 
 Ogni giorno la scheda Oggi ti porta l’energia del giorno, la carta del giorno, l’angelo del giorno, la Luna di oggi e i tuoi numeri personali, ognuno con una spiegazione completa. Nell’Oracolo: tarocchi, Lenormand, I Ching, rune e «Chiedi all’Oracolo» con IA. In Relazioni, la compatibilità con chi ami; in Cicli, il tuo calendario, i grandi transiti dell’anno e il tuo anno in sintesi.
 
@@ -128,7 +128,7 @@ Tutto pronto da condividere nelle Stories con un tocco. I tuoi dati di nascita r
 
 ## Roteiro da Play Console
 
-1. **Criar o app:** Play Console → Criar app → nome "Inteligência Transcendental", idioma padrão Português (Brasil), App, Gratuito.
+1. **Criar o app:** Play Console → Criar app → nome "Mapa Humano", idioma padrão Inglês (Estados Unidos), App, Gratuito.
 2. **Teste fechado obrigatório (contas pessoais novas):** antes de liberar para todo mundo, o Google exige um teste
    fechado com pelo menos 12 testadores por 14 dias seguidos. Crie a faixa "Teste fechado", envie o primeiro `.aab`
    e convide os testadores por e-mail (amigos, família). Depois dos 14 dias, peça o acesso à produção.

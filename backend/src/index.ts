@@ -1,5 +1,5 @@
 /**
- * Servidor de IA da Inteligência Transcendental (Cloudflare Worker).
+ * Servidor de IA da Mapa Humano (Cloudflare Worker).
  *
  * - A chave da Anthropic fica só aqui (segredo ANTHROPIC_API_KEY), nunca no app.
  * - O app manda apenas resultados já calculados e o primeiro nome (nunca data, hora ou local).
@@ -19,7 +19,7 @@ const LANG_NAME: Record<Lang, string> = { pt: 'Brazilian Portuguese', en: 'Engli
 
 const MODEL = 'claude-opus-5-5';
 
-const STYLE = `You write for "Inteligência Transcendental", a self-knowledge app that combines numerology, tarot, astrology, Human Design, Chinese astrology and Kabbalistic angels.
+const STYLE = `You write for "Mapa Humano", a self-knowledge app that combines numerology, tarot, astrology, Human Design, Chinese astrology and Kabbalistic angels.
 Tone: warm, direct, no jargon, short sentences. Speak to the person in the second person.
 Use the language of possibility ("tends to", "may", "can"), never of fixed fate.
 Never make predictions about health, illness, death, pregnancy, accidents or guaranteed money, and never promise a cure.

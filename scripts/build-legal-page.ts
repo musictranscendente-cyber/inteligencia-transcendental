@@ -37,7 +37,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inteligência Transcendental · Privacidade e termos</title>
+<title>Mapa Humano · Privacidade e termos</title>
 <style>
 :root { color-scheme: dark; }
 body { margin: 0; background: #0B0A1A; color: #F2EEE6; font: 16px/1.6 system-ui, sans-serif; }
@@ -54,7 +54,7 @@ small { color: rgba(242, 238, 230, .6); }
 </head>
 <body>
 <main>
-<h1>Inteligência Transcendental</h1>
+<h1>Mapa Humano</h1>
 <small>${LEGAL_UPDATED}</small>
 <nav>${LANGS.map(([lang, label]) => `<a href="#${lang}">${label}</a>`).join('')}</nav>
 ${body}

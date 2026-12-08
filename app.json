@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Inteligência Transcendental",
+    "name": "Human Map",
     "slug": "inteligencia-transcendental",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -41,8 +41,8 @@
     "web": {
       "output": "single",
       "favicon": "./assets/images/favicon.png",
-      "name": "Inteligência Transcendental",
-      "shortName": "Transcendental",
+      "name": "Mapa Humano",
+      "shortName": "Mapa Humano",
       "themeColor": "#0B0A1A",
       "backgroundColor": "#0B0A1A"
     },
@@ -100,6 +100,14 @@
     "owner": "transcendente",
     "updates": {
       "url": "https://u.expo.dev/877edd5d-8937-4e19-87ac-c69eb85589bd"
+    },
+    "locales": {
+      "en": "./locales/en.json",
+      "pt": "./locales/pt.json",
+      "es": "./locales/es.json",
+      "fr": "./locales/fr.json",
+      "de": "./locales/de.json",
+      "it": "./locales/it.json"
     }
   }
 }

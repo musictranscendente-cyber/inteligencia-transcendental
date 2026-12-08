@@ -66,7 +66,7 @@ Everything ready to share to your Stories in one tap. Your birth details stay on
 
 **Nombre:** Mapa Humano
 
-**Descripción corta:** Numerología, tarot, astrología y más, entrelazados en una sola lectura sobre ti.
+**Descripción corta:** Numerología, tarot, astrología y más, unidos en una sola lectura sobre ti.
 
 **Descripción completa:**
 
